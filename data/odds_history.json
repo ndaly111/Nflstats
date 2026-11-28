@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:00:23Z",
+  "generated_at": "2026-11-28T23:20:14Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -15607,6 +15607,69 @@
       "total": 38.5,
       "source": "nflverse",
       "updated_at": "2026-11-28T11:19:19Z"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "game_id": "2026_12_BAL_HOU",
+      "spread": 7.0,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-28T23:20:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "game_id": "2026_12_ATL_MIN",
+      "spread": 6.5,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-28T23:20:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "game_id": "2026_12_NE_LAC",
+      "spread": -3.0,
+      "total": 35.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-28T23:20:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "game_id": "2026_12_SEA_SF",
+      "spread": -1.5,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-28T23:20:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "game_id": "2026_12_LV_CLE",
+      "spread": 6.0,
+      "total": 38.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-28T23:20:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_MIA_DEN",
+      "spread": 14.5,
+      "total": 38.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-28T23:20:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_HOU_PIT",
+      "spread": -3.5,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-28T23:20:14Z"
     }
   ]
 }
