@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:03:45Z",
+  "generated_at": "2026-11-30T12:55:00Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -16030,6 +16030,24 @@
       "total": 44.5,
       "source": "nflverse",
       "updated_at": "2026-11-30T06:03:45Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_MIA_DEN",
+      "spread": 15.5,
+      "total": 36.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-30T12:55:00Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_BUF_NE",
+      "spread": -10.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-11-30T12:55:00Z"
     }
   ]
 }
