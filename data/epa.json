@@ -398571,6 +398571,20 @@
               "def_pass_plays": 39,
               "def_rush": -0.08457958051970339,
               "def_rush_plays": 22
+            },
+            "12": {
+              "off": 0.25440529945412577,
+              "off_plays": 81,
+              "def": -0.0029182871241790753,
+              "def_plays": 88,
+              "off_pass": 0.27495063842260775,
+              "off_pass_plays": 31,
+              "off_rush": 0.2970648995749689,
+              "off_rush_plays": 27,
+              "def_pass": 0.10764868635320977,
+              "def_pass_plays": 53,
+              "def_rush": -0.4741105260128866,
+              "def_rush_plays": 17
             }
           }
         },
@@ -402587,6 +402601,20 @@
               "def_pass": -0.3059779595685742,
               "def_pass_plays": 29,
               "def_rush": -0.2676021179926763,
+              "def_rush_plays": 27
+            },
+            "12": {
+              "off": 0.0029182871241790753,
+              "off_plays": 88,
+              "def": -0.25440529945412577,
+              "def_plays": 81,
+              "off_pass": -0.10764868635320977,
+              "off_pass_plays": 53,
+              "off_rush": 0.4741105260128866,
+              "off_rush_plays": 17,
+              "def_pass": -0.27495063842260775,
+              "def_pass_plays": 31,
+              "def_rush": -0.2970648995749689,
               "def_rush_plays": 27
             }
           }
@@ -407532,6 +407560,34 @@
           "plays": 177
         },
         {
+          "game_id": "2026_12_CAR_TB",
+          "week": 12,
+          "team": "CAR",
+          "opp": "TB",
+          "off_epa_pp": 0.25440529945412577,
+          "def_epa_pp": -0.0029182871241790753,
+          "off_plays": 81,
+          "def_plays": 88,
+          "points_for": 38,
+          "points_against": 20,
+          "net_epa_pp": 0.2514870123299467,
+          "plays": 169
+        },
+        {
+          "game_id": "2026_12_CAR_TB",
+          "week": 12,
+          "team": "TB",
+          "opp": "CAR",
+          "off_epa_pp": 0.0029182871241790753,
+          "def_epa_pp": -0.25440529945412577,
+          "off_plays": 88,
+          "def_plays": 81,
+          "points_for": 20,
+          "points_against": 38,
+          "net_epa_pp": -0.2514870123299467,
+          "plays": 169
+        },
+        {
           "game_id": "2026_12_CHI_DET",
           "week": 12,
           "team": "CHI",
@@ -407898,6 +407954,6 @@
       ]
     }
   },
-  "generated_at": "2026-11-30T12:54:56Z",
-  "git_sha": "79e9cadbf998e3bb8962a028712ae14d0c6588b4"
+  "generated_at": "2026-12-01T20:23:02Z",
+  "git_sha": "593c1710788c400ffa3d9365740fc28099c50c3b"
 }
