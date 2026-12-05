@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:15:05Z",
+  "generated_at": "2026-12-05T23:48:55Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -16840,6 +16840,42 @@
       "total": 36.5,
       "source": "nflverse",
       "updated_at": "2026-12-05T15:15:05Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_SF_NYG",
+      "spread": -7.0,
+      "total": 46.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-05T23:48:55Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_WAS_TEN",
+      "spread": -3.5,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-05T23:48:55Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_DAL_SEA",
+      "spread": 7.0,
+      "total": 51.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-05T23:48:55Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_NYG_SEA",
+      "spread": 7.0,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-05T23:48:55Z"
     }
   ]
 }
