@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:29:12Z",
+  "generated_at": "2026-12-05T15:15:05Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -16831,6 +16831,15 @@
       "total": 37.5,
       "source": "nflverse",
       "updated_at": "2026-12-05T11:29:12Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_HOU_PIT",
+      "spread": -1.5,
+      "total": 36.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-05T15:15:05Z"
     }
   ]
 }
