@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:48:55Z",
+  "generated_at": "2026-12-06T05:44:30Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -16876,6 +16876,15 @@
       "total": 41.5,
       "source": "nflverse",
       "updated_at": "2026-12-05T23:48:55Z"
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "game_id": "2026_13_SF_NYG",
+      "spread": -7.5,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-06T05:44:30Z"
     }
   ]
 }
