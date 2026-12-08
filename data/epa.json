@@ -399334,6 +399334,20 @@
               "def_pass_plays": 38,
               "def_rush": 0.17107588389235234,
               "def_rush_plays": 17
+            },
+            "13": {
+              "off": -0.1340868870159566,
+              "off_plays": 70,
+              "def": -0.19360494730370495,
+              "def_plays": 76,
+              "off_pass": -0.13351377002804882,
+              "off_pass_plays": 29,
+              "off_rush": -0.18599339928464825,
+              "off_rush_plays": 27,
+              "def_pass": -0.409241836063223,
+              "def_pass_plays": 15,
+              "def_rush": -0.1313029794713432,
+              "def_rush_plays": 41
             }
           }
         },
@@ -402607,6 +402621,20 @@
               "def_pass_plays": 36,
               "def_rush": 0.0905600473227694,
               "def_rush_plays": 26
+            },
+            "13": {
+              "off": 0.19360494730370495,
+              "off_plays": 76,
+              "def": 0.1340868870159566,
+              "def_plays": 70,
+              "off_pass": 0.409241836063223,
+              "off_pass_plays": 15,
+              "off_rush": 0.1313029794713432,
+              "off_rush_plays": 41,
+              "def_pass": 0.13351377002804882,
+              "def_pass_plays": 29,
+              "def_rush": 0.18599339928464825,
+              "def_rush_plays": 27
             }
           }
         },
@@ -408401,6 +408429,34 @@
           "plays": 165
         },
         {
+          "game_id": "2026_13_DAL_SEA",
+          "week": 13,
+          "team": "DAL",
+          "opp": "SEA",
+          "off_epa_pp": -0.1340868870159566,
+          "def_epa_pp": -0.19360494730370495,
+          "off_plays": 70,
+          "def_plays": 76,
+          "points_for": 10,
+          "points_against": 36,
+          "net_epa_pp": -0.32769183431966153,
+          "plays": 146
+        },
+        {
+          "game_id": "2026_13_DAL_SEA",
+          "week": 13,
+          "team": "SEA",
+          "opp": "DAL",
+          "off_epa_pp": 0.19360494730370495,
+          "def_epa_pp": 0.1340868870159566,
+          "off_plays": 76,
+          "def_plays": 70,
+          "points_for": 36,
+          "points_against": 10,
+          "net_epa_pp": 0.32769183431966153,
+          "plays": 146
+        },
+        {
           "game_id": "2026_13_DET_ATL",
           "week": 13,
           "team": "ATL",
@@ -408683,6 +408739,6 @@
       ]
     }
   },
-  "generated_at": "2026-12-07T12:38:34Z",
-  "git_sha": "54db99957fd85c3c18ac7e0e6950db224167f4c3"
+  "generated_at": "2026-12-08T13:55:37Z",
+  "git_sha": "22d511ae0f3d5daab42f037d9f68c05a74d7a210"
 }
