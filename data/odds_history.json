@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:55:39Z",
+  "generated_at": "2026-12-08T17:38:23Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -17416,6 +17416,33 @@
       "total": 40.5,
       "source": "nflverse",
       "updated_at": "2026-12-08T13:55:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_MIN_NE",
+      "spread": -4.5,
+      "total": 39.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-08T17:38:23Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_HOU_WAS",
+      "spread": -3.0,
+      "total": 44.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-08T17:38:23Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_KC_CIN",
+      "spread": -2.5,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-08T17:38:23Z"
     }
   ]
 }
