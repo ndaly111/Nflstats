@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:56:19Z",
+  "generated_at": "2026-12-10T12:54:24Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -17713,6 +17713,51 @@
       "total": 38.5,
       "source": "nflverse",
       "updated_at": "2026-12-09T19:56:19Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_ATL_CLE",
+      "spread": 3.0,
+      "total": 35.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-10T12:54:23Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_IND_PHI",
+      "spread": 2.5,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-10T12:54:23Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_LAC_LV",
+      "spread": 2.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-10T12:54:23Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_KC_CIN",
+      "spread": -2.5,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-10T12:54:23Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_NYG_SEA",
+      "spread": 7.5,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-10T12:54:23Z"
     }
   ]
 }
