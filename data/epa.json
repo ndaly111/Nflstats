@@ -397763,7 +397763,8 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
       "teams": [
         {
@@ -401424,6 +401425,20 @@
               "def_pass_plays": 43,
               "def_rush": -0.1406236492294296,
               "def_rush_plays": 13
+            },
+            "14": {
+              "off": -0.10990479451966317,
+              "off_plays": 81,
+              "def": 0.1529103771311424,
+              "def_plays": 76,
+              "off_pass": -0.06403743700585196,
+              "off_pass_plays": 40,
+              "off_rush": -0.28694723003291356,
+              "off_rush_plays": 24,
+              "def_pass": 0.3009514503334706,
+              "def_pass_plays": 36,
+              "def_rush": 0.21198084641029757,
+              "def_rush_plays": 22
             }
           }
         },
@@ -401597,6 +401612,20 @@
               "def_pass_plays": 31,
               "def_rush": -0.05595186443064491,
               "def_rush_plays": 26
+            },
+            "14": {
+              "off": -0.1529103771311424,
+              "off_plays": 76,
+              "def": 0.10990479451966317,
+              "def_plays": 81,
+              "off_pass": -0.3009514503334706,
+              "off_pass_plays": 36,
+              "off_rush": -0.21198084641029757,
+              "off_rush_plays": 22,
+              "def_pass": 0.06403743700585196,
+              "def_pass_plays": 40,
+              "def_rush": 0.28694723003291356,
+              "def_rush_plays": 24
             }
           }
         },
@@ -408735,10 +408764,38 @@
           "points_against": 27,
           "net_epa_pp": -0.053557996974388476,
           "plays": 159
+        },
+        {
+          "game_id": "2026_14_MIN_NE",
+          "week": 14,
+          "team": "MIN",
+          "opp": "NE",
+          "off_epa_pp": -0.10990479451966317,
+          "def_epa_pp": 0.1529103771311424,
+          "off_plays": 81,
+          "def_plays": 76,
+          "points_for": 10,
+          "points_against": 9,
+          "net_epa_pp": 0.043005582611479215,
+          "plays": 157
+        },
+        {
+          "game_id": "2026_14_MIN_NE",
+          "week": 14,
+          "team": "NE",
+          "opp": "MIN",
+          "off_epa_pp": -0.1529103771311424,
+          "def_epa_pp": 0.10990479451966317,
+          "off_plays": 76,
+          "def_plays": 81,
+          "points_for": 9,
+          "points_against": 10,
+          "net_epa_pp": -0.043005582611479215,
+          "plays": 157
         }
       ]
     }
   },
-  "generated_at": "2026-12-10T17:41:05Z",
-  "git_sha": "d2a66cdd992e6986c7e341fae5d79880aefcafbc"
+  "generated_at": "2026-12-11T18:59:17Z",
+  "git_sha": "5141f109ae0f7169d9886125b61d92a51c991ed8"
 }
