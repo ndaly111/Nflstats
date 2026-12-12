@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:42:33Z",
+  "generated_at": "2026-12-12T21:31:19Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -17920,6 +17920,15 @@
       "total": 40.5,
       "source": "nflverse",
       "updated_at": "2026-12-12T17:42:33Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_CHI_MIA",
+      "spread": -16.5,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-12T21:31:19Z"
     }
   ]
 }
