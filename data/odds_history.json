@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:31:19Z",
+  "generated_at": "2026-12-13T11:36:00Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -17929,6 +17929,51 @@
       "total": 40.5,
       "source": "nflverse",
       "updated_at": "2026-12-12T21:31:19Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_ATL_CLE",
+      "spread": 3.0,
+      "total": 36.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-13T11:36:00Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_TEN_DET",
+      "spread": 9.5,
+      "total": 53.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-13T11:36:00Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_CHI_MIA",
+      "spread": -16.5,
+      "total": 39.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-13T11:36:00Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_DEN_NYJ",
+      "spread": -3.0,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-13T11:36:00Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_IND_PHI",
+      "spread": 2.5,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-13T11:36:00Z"
     }
   ]
 }
