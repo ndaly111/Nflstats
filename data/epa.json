@@ -400555,6 +400555,20 @@
               "def_pass_plays": 35,
               "def_rush": 0.145255308308324,
               "def_rush_plays": 24
+            },
+            "14": {
+              "off": -0.004596642553521607,
+              "off_plays": 77,
+              "def": 0.23260167848588895,
+              "def_plays": 72,
+              "off_pass": 0.06961282998605915,
+              "off_pass_plays": 28,
+              "off_rush": -0.059992239027516894,
+              "off_rush_plays": 34,
+              "def_pass": 0.27119993496218064,
+              "def_pass_plays": 32,
+              "def_rush": 0.33300231782148876,
+              "def_rush_plays": 21
             }
           }
         },
@@ -402785,6 +402799,20 @@
               "def_pass_plays": 40,
               "def_rush": 0.05855531624872669,
               "def_rush_plays": 18
+            },
+            "14": {
+              "off": -0.23260167848588895,
+              "off_plays": 72,
+              "def": 0.004596642553521607,
+              "def_plays": 77,
+              "off_pass": -0.27119993496218064,
+              "off_pass_plays": 32,
+              "off_rush": -0.33300231782148876,
+              "off_rush_plays": 21,
+              "def_pass": -0.06961282998605915,
+              "def_pass_plays": 28,
+              "def_rush": 0.059992239027516894,
+              "def_rush_plays": 34
             }
           }
         },
@@ -409466,6 +409494,34 @@
           "plays": 152
         },
         {
+          "game_id": "2026_14_PIT_JAX",
+          "week": 14,
+          "team": "JAX",
+          "opp": "PIT",
+          "off_epa_pp": -0.004596642553521607,
+          "def_epa_pp": 0.23260167848588895,
+          "off_plays": 77,
+          "def_plays": 72,
+          "points_for": 27,
+          "points_against": 9,
+          "net_epa_pp": 0.22800503593236734,
+          "plays": 149
+        },
+        {
+          "game_id": "2026_14_PIT_JAX",
+          "week": 14,
+          "team": "PIT",
+          "opp": "JAX",
+          "off_epa_pp": -0.23260167848588895,
+          "def_epa_pp": 0.004596642553521607,
+          "off_plays": 72,
+          "def_plays": 77,
+          "points_for": 9,
+          "points_against": 27,
+          "net_epa_pp": -0.22800503593236734,
+          "plays": 149
+        },
+        {
           "game_id": "2026_14_TB_BAL",
           "week": 14,
           "team": "BAL",
@@ -409524,6 +409580,6 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T18:28:33Z",
-  "git_sha": "b36740d58cd55250e09f677106238183810e71df"
+  "generated_at": "2026-12-15T22:36:08Z",
+  "git_sha": "1c4e45d7673ffe7e92294d9d17e361d0e75a62db"
 }
