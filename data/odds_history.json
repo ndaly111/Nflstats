@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:28:37Z",
+  "generated_at": "2026-12-15T00:27:39Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -18334,6 +18334,87 @@
       "total": 38.5,
       "source": "nflverse",
       "updated_at": "2026-12-14T18:28:37Z"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "2026_14_PIT_JAX",
+      "spread": 5.5,
+      "total": 37.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_SEA_PHI",
+      "spread": -11.5,
+      "total": 39.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_CHI_BUF",
+      "spread": 2.5,
+      "total": 55.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_JAX_HOU",
+      "spread": -2.5,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_BAL_PIT",
+      "spread": 2.5,
+      "total": 38.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NO_TB",
+      "spread": 6.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_ATL_WAS",
+      "spread": 5.5,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NYJ_ARI",
+      "spread": -3.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_DEN_LV",
+      "spread": -6.5,
+      "total": 45.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-15T00:27:39Z"
     }
   ]
 }

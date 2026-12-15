@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:28:37Z",
+  "generated_at": "2026-12-15T00:27:39Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "seasons": {
     "2026": {
@@ -2079,7 +2079,7 @@
           "week": 16,
           "home": "IND",
           "away": "CIN",
-          "gameday": "2026-12-27",
+          "gameday": "2026-12-26",
           "season_type": null,
           "game_type": "REG"
         },
@@ -2097,7 +2097,7 @@
           "week": 16,
           "home": "MIN",
           "away": "WAS",
-          "gameday": "2026-12-27",
+          "gameday": "2026-12-26",
           "season_type": null,
           "game_type": "REG"
         },
