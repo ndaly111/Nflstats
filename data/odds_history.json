@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:40:44Z",
+  "generated_at": "2026-12-16T23:44:53Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -18712,6 +18712,33 @@
       "total": 37.5,
       "source": "nflverse",
       "updated_at": "2026-12-16T16:40:44Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_IND_TEN",
+      "spread": -1.5,
+      "total": 48.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-16T23:44:53Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_DET_MIN",
+      "spread": 4.5,
+      "total": 44.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-16T23:44:53Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_CAR_PIT",
+      "spread": 2.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-16T23:44:53Z"
     }
   ]
 }
