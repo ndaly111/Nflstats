@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:57:45Z",
+  "generated_at": "2026-12-18T17:30:05Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -18802,6 +18802,15 @@
       "total": 47.5,
       "source": "nflverse",
       "updated_at": "2026-12-18T03:53:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_JAX_HOU",
+      "spread": 3.5,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-18T17:30:05Z"
     }
   ]
 }
