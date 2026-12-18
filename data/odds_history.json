@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:45:57Z",
+  "generated_at": "2026-12-18T03:53:14Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -18775,6 +18775,33 @@
       "total": 43.5,
       "source": "nflverse",
       "updated_at": "2026-12-17T21:45:57Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_SF_LAC",
+      "spread": -9.5,
+      "total": 50.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-18T03:53:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_JAX_HOU",
+      "spread": 3.0,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-18T03:53:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_BUF_DEN",
+      "spread": -2.5,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-18T03:53:14Z"
     }
   ]
 }
