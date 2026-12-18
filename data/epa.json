@@ -397764,7 +397764,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "teams": [
         {
@@ -401130,6 +401131,20 @@
               "def_pass_plays": 54,
               "def_rush": 0.10372893972019283,
               "def_rush_plays": 27
+            },
+            "15": {
+              "off": -0.16161742868164156,
+              "off_plays": 87,
+              "def": 0.019445855420528242,
+              "def_plays": 89,
+              "off_pass": -0.14446355937273728,
+              "off_pass_plays": 50,
+              "off_rush": -0.28420977720301305,
+              "off_rush_plays": 16,
+              "def_pass": -0.23369683718205997,
+              "def_pass_plays": 35,
+              "def_rush": 0.005963981352238237,
+              "def_rush_plays": 33
             }
           }
         },
@@ -403187,6 +403202,20 @@
               "def_pass_plays": 38,
               "def_rush": -0.012001073467619108,
               "def_rush_plays": 18
+            },
+            "15": {
+              "off": -0.019445855420528242,
+              "off_plays": 89,
+              "def": 0.16161742868164156,
+              "def_plays": 87,
+              "off_pass": 0.23369683718205997,
+              "off_pass_plays": 35,
+              "off_rush": -0.005963981352238237,
+              "off_rush_plays": 33,
+              "def_pass": 0.14446355937273728,
+              "def_pass_plays": 50,
+              "def_rush": 0.28420977720301305,
+              "def_rush_plays": 16
             }
           }
         },
@@ -409576,10 +409605,38 @@
           "points_against": 31,
           "net_epa_pp": -0.06334530744023585,
           "plays": 165
+        },
+        {
+          "game_id": "2026_15_SF_LAC",
+          "week": 15,
+          "team": "LAC",
+          "opp": "SF",
+          "off_epa_pp": -0.16161742868164156,
+          "def_epa_pp": 0.019445855420528242,
+          "off_plays": 87,
+          "def_plays": 89,
+          "points_for": 21,
+          "points_against": 31,
+          "net_epa_pp": -0.14217157326111332,
+          "plays": 176
+        },
+        {
+          "game_id": "2026_15_SF_LAC",
+          "week": 15,
+          "team": "SF",
+          "opp": "LAC",
+          "off_epa_pp": -0.019445855420528242,
+          "def_epa_pp": 0.16161742868164156,
+          "off_plays": 89,
+          "def_plays": 87,
+          "points_for": 31,
+          "points_against": 21,
+          "net_epa_pp": 0.14217157326111332,
+          "plays": 176
         }
       ]
     }
   },
-  "generated_at": "2026-12-17T09:14:14Z",
-  "git_sha": "3b4156c5343c53531ee3bf008a6c8312bd1e38ef"
+  "generated_at": "2026-12-18T09:07:50Z",
+  "git_sha": "82c3ea5a39693c7b33e39765c57ace1a9efbae68"
 }
