@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:53:15Z",
+  "generated_at": "2026-12-19T11:28:33Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -18847,6 +18847,24 @@
       "total": 43.5,
       "source": "nflverse",
       "updated_at": "2026-12-19T03:48:53Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_SEA_PHI",
+      "spread": -11.5,
+      "total": 39.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-19T11:28:33Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_CHI_BUF",
+      "spread": 3.0,
+      "total": 55.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-19T11:28:33Z"
     }
   ]
 }
