@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:51:56Z",
+  "generated_at": "2026-12-20T03:36:28Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -18928,6 +18928,87 @@
       "total": 43.5,
       "source": "nflverse",
       "updated_at": "2026-12-19T20:51:56Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_SEA_PHI",
+      "spread": -11.5,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_CIN_CAR",
+      "spread": -3.0,
+      "total": 55.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_MIA_GB",
+      "spread": 13.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_CLE_NYG",
+      "spread": 2.5,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NO_TB",
+      "spread": 7.0,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_IND_TEN",
+      "spread": 1.5,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_HOU_PHI",
+      "spread": -8.5,
+      "total": 39.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_LA_SEA",
+      "spread": 4.5,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_LAC_MIA",
+      "spread": -3.5,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T03:36:28Z"
     }
   ]
 }
