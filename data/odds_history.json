@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:59:18Z",
+  "generated_at": "2026-12-20T11:37:12Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -19045,6 +19045,15 @@
       "total": 48.5,
       "source": "nflverse",
       "updated_at": "2026-12-20T08:59:18Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NO_TB",
+      "spread": 6.5,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-20T11:37:12Z"
     }
   ]
 }
