@@ -397806,7 +397806,7 @@
               "def_plays": 72,
               "off_pass": 0.17234721861160213,
               "off_pass_plays": 53,
-              "off_rush": 0.06975776482517014,
+              "off_rush": 0.06975776482517013,
               "off_rush_plays": 27,
               "def_pass": -0.6832238397165874,
               "def_pass_plays": 27,
@@ -397818,9 +397818,9 @@
               "off_plays": 85,
               "def": 0.009704484604169433,
               "def_plays": 83,
-              "off_pass": -0.4062117741228628,
+              "off_pass": -0.40621177412286275,
               "off_pass_plays": 37,
-              "off_rush": 0.09889735748799461,
+              "off_rush": 0.09889735748799454,
               "off_rush_plays": 26,
               "def_pass": -0.07046371637759748,
               "def_pass_plays": 34,
@@ -397888,7 +397888,7 @@
               "off_plays": 65,
               "def": -0.07913117196148213,
               "def_plays": 80,
-              "off_pass": -0.15515143974316595,
+              "off_pass": -0.15515143974316592,
               "off_pass_plays": 33,
               "off_rush": -0.14188873600048066,
               "off_rush_plays": 18,
@@ -397952,6 +397952,20 @@
               "def_pass_plays": 29,
               "def_rush": -0.2361885766405226,
               "def_rush_plays": 23
+            },
+            "15": {
+              "off": -0.1998445749702211,
+              "off_plays": 85,
+              "def": -0.07115312718939307,
+              "def_plays": 87,
+              "off_pass": -0.04338813420623028,
+              "off_pass_plays": 42,
+              "off_rush": -0.39305668536884814,
+              "off_rush_plays": 24,
+              "def_pass": -0.43746434198427814,
+              "def_pass_plays": 27,
+              "def_rush": 0.2128022372422223,
+              "def_rush_plays": 40
             }
           }
         },
@@ -397965,7 +397979,7 @@
               "def_plays": 84,
               "off_pass": -0.47686458806124077,
               "off_pass_plays": 26,
-              "off_rush": -0.0824884781950431,
+              "off_rush": -0.08248847819504312,
               "off_rush_plays": 31,
               "def_pass": 0.26378423296542286,
               "def_pass_plays": 43,
@@ -397977,9 +397991,9 @@
               "off_plays": 83,
               "def": 0.0019773826152957863,
               "def_plays": 82,
-              "off_pass": -0.5954593506895419,
+              "off_pass": -0.5954593506895418,
               "off_pass_plays": 35,
-              "off_rush": -0.13895268047238998,
+              "off_rush": -0.13895268047239,
               "off_rush_plays": 32,
               "def_pass": -0.2737850591706287,
               "def_pass_plays": 38,
@@ -398007,7 +398021,7 @@
               "def_plays": 99,
               "off_pass": 0.39875993234651486,
               "off_pass_plays": 21,
-              "off_rush": 0.33428729058344253,
+              "off_rush": 0.3342872905834426,
               "off_rush_plays": 33,
               "def_pass": -0.007755506601696807,
               "def_pass_plays": 50,
@@ -398037,7 +398051,7 @@
               "off_pass_plays": 40,
               "off_rush": -0.22420030943843616,
               "off_rush_plays": 12,
-              "def_pass": -0.2079303105189198,
+              "def_pass": -0.20793031051891986,
               "def_pass_plays": 40,
               "def_rush": 0.12488322344244113,
               "def_rush_plays": 32
@@ -398095,7 +398109,7 @@
               "off_rush_plays": 20,
               "def_pass": -0.34170255382224757,
               "def_pass_plays": 36,
-              "def_rush": -0.011380784768501186,
+              "def_rush": -0.011380784768501153,
               "def_rush_plays": 27
             },
             "12": {
@@ -398103,9 +398117,9 @@
               "off_plays": 77,
               "def": -0.059671230618067166,
               "def_plays": 76,
-              "off_pass": -0.3338547014265722,
+              "off_pass": -0.3338547014265721,
               "off_pass_plays": 24,
-              "off_rush": 0.11069549402346962,
+              "off_rush": 0.11069549402346959,
               "off_rush_plays": 38,
               "def_pass": 0.005936292023782504,
               "def_pass_plays": 30,
@@ -398117,9 +398131,9 @@
               "off_plays": 82,
               "def": 0.09025652767885135,
               "def_plays": 85,
-              "off_pass": -0.22394297507665278,
+              "off_pass": -0.2239429750766528,
               "off_pass_plays": 42,
-              "off_rush": -0.297665500064934,
+              "off_rush": -0.2976655000649339,
               "off_rush_plays": 20,
               "def_pass": -0.18985640516510685,
               "def_pass_plays": 30,
@@ -398139,6 +398153,20 @@
               "def_pass_plays": 34,
               "def_rush": -0.08712020338126025,
               "def_rush_plays": 38
+            },
+            "15": {
+              "off": -0.058460909726912494,
+              "off_plays": 92,
+              "def": 0.12161086770900638,
+              "def_plays": 65,
+              "off_pass": 0.07349594085250176,
+              "off_pass_plays": 40,
+              "off_rush": -0.060148503604495564,
+              "off_rush_plays": 35,
+              "def_pass": -0.2099288530099441,
+              "def_pass_plays": 26,
+              "def_rush": 0.3161250152793917,
+              "def_rush_plays": 23
             }
           }
         },
@@ -398250,7 +398278,7 @@
               "def_plays": 97,
               "off_pass": -0.6023793678346412,
               "off_pass_plays": 30,
-              "off_rush": -0.1276538481357473,
+              "off_rush": -0.1276538481357472,
               "off_rush_plays": 18,
               "def_pass": -0.06226494955009712,
               "def_pass_plays": 36,
@@ -398276,7 +398304,7 @@
               "off_plays": 87,
               "def": 0.0311800894199891,
               "def_plays": 74,
-              "off_pass": -0.05041269058945829,
+              "off_pass": -0.05041269058945831,
               "off_pass_plays": 50,
               "off_rush": -0.04323319690333143,
               "off_rush_plays": 15,
@@ -398304,7 +398332,7 @@
               "off_plays": 84,
               "def": 0.0029680604328255543,
               "def_plays": 93,
-              "off_pass": 0.09881900941835185,
+              "off_pass": 0.0988190094183519,
               "off_pass_plays": 27,
               "off_rush": -0.0018834054572864675,
               "off_rush_plays": 33,
@@ -398326,6 +398354,20 @@
               "def_pass_plays": 52,
               "def_rush": 0.029337585219819533,
               "def_rush_plays": 21
+            },
+            "15": {
+              "off": -0.15234055204116226,
+              "off_plays": 86,
+              "def": 0.13713504557687672,
+              "def_plays": 99,
+              "off_pass": -0.17107699633479007,
+              "off_pass_plays": 40,
+              "off_rush": -0.19253375428609096,
+              "off_rush_plays": 21,
+              "def_pass": 0.19273376147532162,
+              "def_pass_plays": 44,
+              "def_rush": 0.09560216068134368,
+              "def_rush_plays": 33
             }
           }
         },
@@ -398369,9 +398411,9 @@
               "off_pass_plays": 30,
               "off_rush": 0.13690944731578283,
               "off_rush_plays": 32,
-              "def_pass": 0.15779170439234436,
+              "def_pass": 0.15779170439234433,
               "def_pass_plays": 36,
-              "def_rush": -0.04602941889946334,
+              "def_rush": -0.04602941889946331,
               "def_rush_plays": 28
             },
             "4": {
@@ -398383,9 +398425,9 @@
               "off_pass_plays": 35,
               "off_rush": 0.11981442805516851,
               "off_rush_plays": 20,
-              "def_pass": -0.2252583784075678,
+              "def_pass": -0.22525837840756785,
               "def_pass_plays": 39,
-              "def_rush": -0.06054978653203746,
+              "def_rush": -0.06054978653203744,
               "def_rush_plays": 33
             },
             "5": {
@@ -398409,7 +398451,7 @@
               "def_plays": 86,
               "off_pass": 0.2482082447389486,
               "off_pass_plays": 35,
-              "off_rush": 0.03153527619416631,
+              "off_rush": 0.03153527619416633,
               "off_rush_plays": 26,
               "def_pass": -0.22548108824352728,
               "def_pass_plays": 41,
@@ -398427,7 +398469,7 @@
               "off_rush_plays": 39,
               "def_pass": 0.6023793678346412,
               "def_pass_plays": 30,
-              "def_rush": 0.1276538481357473,
+              "def_rush": 0.1276538481357472,
               "def_rush_plays": 18
             },
             "9": {
@@ -398491,11 +398533,11 @@
               "off_plays": 77,
               "def": -0.07684803796198358,
               "def_plays": 80,
-              "off_pass": 0.08041375606770368,
+              "off_pass": 0.08041375606770365,
               "off_pass_plays": 31,
               "off_rush": 0.05595186443064491,
               "off_rush_plays": 26,
-              "def_pass": -0.06036913999514817,
+              "def_pass": -0.060369139995148195,
               "def_pass_plays": 31,
               "def_rush": -0.09504621718734046,
               "def_rush_plays": 26
@@ -398525,7 +398567,7 @@
               "off_rush_plays": 30,
               "def_pass": -0.22370309821492584,
               "def_pass_plays": 41,
-              "def_rush": -0.25540351957122776,
+              "def_rush": -0.2554035195712277,
               "def_rush_plays": 23
             }
           }
@@ -398556,9 +398598,9 @@
               "off_pass_plays": 38,
               "off_rush": -0.11614639594344325,
               "off_rush_plays": 21,
-              "def_pass": 0.5954593506895419,
+              "def_pass": 0.5954593506895418,
               "def_pass_plays": 35,
-              "def_rush": 0.13895268047238998,
+              "def_rush": 0.13895268047239,
               "def_rush_plays": 32
             },
             "3": {
@@ -398714,6 +398756,20 @@
               "def_pass_plays": 38,
               "def_rush": -0.013690223746685017,
               "def_rush_plays": 18
+            },
+            "15": {
+              "off": 0.2867003668283819,
+              "off_plays": 89,
+              "def": -0.03877259438048432,
+              "def_plays": 80,
+              "off_pass": 0.612803024135821,
+              "off_pass_plays": 33,
+              "off_rush": 0.13807535665845028,
+              "off_rush_plays": 31,
+              "def_pass": -0.03995645027746221,
+              "def_pass_plays": 41,
+              "def_rush": -0.10894262332692888,
+              "def_rush_plays": 20
             }
           }
         },
@@ -398795,7 +398851,7 @@
               "off_plays": 96,
               "def": 0.1693661630941657,
               "def_plays": 69,
-              "off_pass": 0.2079303105189198,
+              "off_pass": 0.20793031051891986,
               "off_pass_plays": 40,
               "off_rush": -0.12488322344244113,
               "off_rush_plays": 32,
@@ -398815,7 +398871,7 @@
               "off_rush_plays": 29,
               "def_pass": -0.3336809289490195,
               "def_pass_plays": 32,
-              "def_rush": 0.06652186928960405,
+              "def_rush": 0.06652186928960402,
               "def_rush_plays": 17
             },
             "8": {
@@ -398897,9 +398953,9 @@
               "off_pass_plays": 26,
               "off_rush": 0.049017888462765245,
               "off_rush_plays": 29,
-              "def_pass": 0.007521055143871595,
+              "def_pass": 0.007521055143871616,
               "def_pass_plays": 44,
-              "def_rush": 0.10977623471698526,
+              "def_rush": 0.10977623471698521,
               "def_rush_plays": 30
             },
             "15": {
@@ -398909,7 +398965,7 @@
               "def_plays": 75,
               "off_pass": 0.22370309821492584,
               "off_pass_plays": 41,
-              "off_rush": 0.25540351957122776,
+              "off_rush": 0.2554035195712277,
               "off_rush_plays": 23,
               "def_pass": -0.4016526073583918,
               "def_pass_plays": 31,
@@ -398968,9 +399024,9 @@
               "off_plays": 90,
               "def": -0.09267842664107138,
               "def_plays": 75,
-              "off_pass": 0.09772044002828739,
+              "off_pass": 0.09772044002828736,
               "off_pass_plays": 56,
-              "off_rush": -0.2372368832344448,
+              "off_rush": -0.23723688323444475,
               "off_rush_plays": 15,
               "def_pass": -0.2835545561686415,
               "def_pass_plays": 28,
@@ -399102,6 +399158,20 @@
               "def_pass_plays": 36,
               "def_rush": -0.08784226555460635,
               "def_rush_plays": 24
+            },
+            "15": {
+              "off": 0.03877259438048432,
+              "off_plays": 80,
+              "def": -0.2867003668283819,
+              "def_plays": 89,
+              "off_pass": 0.03995645027746221,
+              "off_pass_plays": 41,
+              "off_rush": 0.10894262332692888,
+              "off_rush_plays": 20,
+              "def_pass": -0.612803024135821,
+              "def_pass_plays": 33,
+              "def_rush": -0.13807535665845028,
+              "def_rush_plays": 31
             }
           }
         },
@@ -399257,9 +399327,9 @@
               "off_pass_plays": 40,
               "off_rush": -0.14911886288454113,
               "off_rush_plays": 21,
-              "def_pass": -0.08370815681829817,
+              "def_pass": -0.08370815681829825,
               "def_pass_plays": 21,
-              "def_rush": 0.20635858448254452,
+              "def_rush": 0.20635858448254457,
               "def_rush_plays": 29
             },
             "13": {
@@ -399289,6 +399359,20 @@
               "def_pass_plays": 42,
               "def_rush": 0.09959577737767418,
               "def_rush_plays": 8
+            },
+            "15": {
+              "off": 0.00010725352633508513,
+              "off_plays": 72,
+              "def": -0.08211025587187368,
+              "def_plays": 73,
+              "off_pass": -0.1026116896983902,
+              "off_pass_plays": 27,
+              "off_rush": -0.10453792038402068,
+              "off_rush_plays": 28,
+              "def_pass": -0.4209857626153129,
+              "def_pass_plays": 19,
+              "def_rush": -0.11737599097172657,
+              "def_rush_plays": 34
             }
           }
         },
@@ -399356,9 +399440,9 @@
               "off_plays": 71,
               "def": -0.055211010868291915,
               "def_plays": 92,
-              "off_pass": -0.07396960712307313,
+              "off_pass": -0.07396960712307317,
               "off_pass_plays": 43,
-              "off_rush": 0.09344989387994929,
+              "off_rush": 0.09344989387994942,
               "off_rush_plays": 13,
               "def_pass": -0.15669942779311277,
               "def_pass_plays": 26,
@@ -399444,9 +399528,9 @@
               "off_pass_plays": 34,
               "off_rush": 0.2613090553408491,
               "off_rush_plays": 29,
-              "def_pass": -0.05479254600539481,
+              "def_pass": -0.05479254600539486,
               "def_pass_plays": 34,
-              "def_rush": -0.03591576417040589,
+              "def_rush": -0.03591576417040584,
               "def_rush_plays": 28
             },
             "12": {
@@ -399476,6 +399560,20 @@
               "def_pass_plays": 15,
               "def_rush": -0.1313029794713432,
               "def_rush_plays": 41
+            },
+            "15": {
+              "off": 0.11839981773072268,
+              "off_plays": 68,
+              "def": -0.16879337670017483,
+              "def_plays": 79,
+              "off_pass": 0.0238010414806565,
+              "off_pass_plays": 28,
+              "off_rush": 0.34392248695549954,
+              "off_rush_plays": 24,
+              "def_pass": -0.2338073435241209,
+              "def_pass_plays": 28,
+              "def_rush": -0.16221854526096768,
+              "def_rush_plays": 35
             }
           }
         },
@@ -399545,7 +399643,7 @@
               "def_plays": 83,
               "off_pass": -0.168101352982722,
               "off_pass_plays": 28,
-              "off_rush": -0.18425809248444472,
+              "off_rush": -0.18425809248444464,
               "off_rush_plays": 29,
               "def_pass": 0.4480867924936657,
               "def_pass_plays": 28,
@@ -399559,7 +399657,7 @@
               "def_plays": 102,
               "off_pass": -0.15993450036828563,
               "off_pass_plays": 29,
-              "off_rush": -0.030347102817915216,
+              "off_rush": -0.030347102817915222,
               "off_rush_plays": 27,
               "def_pass": 0.10166683137111238,
               "def_pass_plays": 55,
@@ -399587,11 +399685,11 @@
               "def_plays": 88,
               "off_pass": 0.1841409219394696,
               "off_pass_plays": 34,
-              "off_rush": 0.026871050069152934,
+              "off_rush": 0.026871050069152892,
               "off_rush_plays": 22,
-              "def_pass": -0.23072808901505742,
+              "def_pass": -0.2307280890150574,
               "def_pass_plays": 43,
-              "def_rush": 0.008669556780356363,
+              "def_rush": 0.008669556780356288,
               "def_rush_plays": 24
             },
             "9": {
@@ -399643,7 +399741,7 @@
               "def_plays": 69,
               "off_pass": 0.5427951860796676,
               "off_pass_plays": 30,
-              "off_rush": -0.009376137373660996,
+              "off_rush": -0.009376137373660984,
               "off_rush_plays": 37,
               "def_pass": 0.14391661310671439,
               "def_pass_plays": 29,
@@ -399663,6 +399761,20 @@
               "def_pass_plays": 39,
               "def_rush": 0.0001973599743611665,
               "def_rush_plays": 30
+            },
+            "15": {
+              "off": 0.0692908914054876,
+              "off_plays": 79,
+              "def": -0.024406163070307435,
+              "def_plays": 82,
+              "off_pass": 0.17465107983583716,
+              "off_pass_plays": 42,
+              "off_rush": 0.07999854917971032,
+              "off_rush_plays": 19,
+              "def_pass": -0.04139482191812251,
+              "def_pass_plays": 29,
+              "def_rush": -0.1374227258789097,
+              "def_rush_plays": 31
             }
           }
         },
@@ -399744,7 +399856,7 @@
               "off_plays": 82,
               "def": 0.04840120941607501,
               "def_plays": 80,
-              "off_pass": 0.24543313298139885,
+              "off_pass": 0.2454331329813989,
               "off_pass_plays": 33,
               "off_rush": -0.27353769942887646,
               "off_rush_plays": 32,
@@ -399832,9 +399944,9 @@
               "off_pass_plays": 30,
               "off_rush": -0.22869370223604107,
               "off_rush_plays": 31,
-              "def_pass": 0.22394297507665278,
+              "def_pass": 0.2239429750766528,
               "def_pass_plays": 42,
-              "def_rush": 0.297665500064934,
+              "def_rush": 0.2976655000649339,
               "def_rush_plays": 20
             },
             "14": {
@@ -399844,12 +399956,26 @@
               "def_plays": 83,
               "off_pass": 0.29543471514574365,
               "off_pass_plays": 35,
-              "off_rush": 0.005191689445876298,
+              "off_rush": 0.005191689445876353,
               "off_rush_plays": 28,
               "def_pass": -0.10057037491947561,
               "def_pass_plays": 44,
               "def_rush": -0.16960182055360518,
               "def_rush_plays": 24
+            },
+            "15": {
+              "off": 0.022488390130584304,
+              "off_plays": 73,
+              "def": 0.04060259278491826,
+              "def_plays": 89,
+              "off_pass": 0.04913825319278392,
+              "off_pass_plays": 27,
+              "off_rush": 0.04994809341966533,
+              "off_rush_plays": 28,
+              "def_pass": 0.1386954399041076,
+              "def_pass_plays": 50,
+              "def_rush": -0.0355544440925211,
+              "def_rush_plays": 18
             }
           }
         },
@@ -399857,15 +399983,15 @@
           "team": "GB",
           "weeks": {
             "1": {
-              "off": -0.10480039852100749,
+              "off": -0.1048003985210075,
               "off_plays": 89,
-              "def": -0.06990175980837791,
+              "def": -0.0699017598083779,
               "def_plays": 84,
               "off_pass": -0.040215292799721365,
               "off_pass_plays": 46,
               "off_rush": -0.27980471339651103,
               "off_rush_plays": 21,
-              "def_pass": -0.07197419855274166,
+              "def_pass": -0.07197419855274159,
               "def_pass_plays": 28,
               "def_rush": 0.007808287112106501,
               "def_rush_plays": 31
@@ -399949,7 +400075,7 @@
               "off_pass_plays": 46,
               "off_rush": -0.15548350864613847,
               "off_rush_plays": 19,
-              "def_pass": -0.24543313298139885,
+              "def_pass": -0.2454331329813989,
               "def_pass_plays": 33,
               "def_rush": 0.27353769942887646,
               "def_rush_plays": 32
@@ -399973,7 +400099,7 @@
               "off_plays": 89,
               "def": 0.043185901908368705,
               "def_plays": 81,
-              "off_pass": 0.56156497799329,
+              "off_pass": 0.5615649779932899,
               "off_pass_plays": 32,
               "off_rush": -0.08712636542690771,
               "off_rush_plays": 33,
@@ -400037,6 +400163,20 @@
               "def_pass_plays": 34,
               "def_rush": 0.06611727992047714,
               "def_rush_plays": 28
+            },
+            "15": {
+              "off": 0.13409491509633317,
+              "off_plays": 88,
+              "def": 0.14582891124321654,
+              "def_plays": 54,
+              "off_pass": 0.2540281798384019,
+              "off_pass_plays": 34,
+              "off_rush": 0.18111439273629232,
+              "off_rush_plays": 35,
+              "def_pass": 0.1792621746945302,
+              "def_pass_plays": 19,
+              "def_rush": 0.09253461982019943,
+              "def_rush_plays": 21
             }
           }
         },
@@ -400106,11 +400246,11 @@
               "def_plays": 77,
               "off_pass": 0.24180365516301683,
               "off_pass_plays": 36,
-              "off_rush": -0.10487371141972619,
+              "off_rush": -0.10487371141972623,
               "off_rush_plays": 25,
               "def_pass": 0.350915024845576,
               "def_pass_plays": 40,
-              "def_rush": 0.24918215156435317,
+              "def_rush": 0.2491821515643531,
               "def_rush_plays": 18
             },
             "6": {
@@ -400122,9 +400262,9 @@
               "off_pass_plays": 34,
               "off_rush": 0.03191235074387217,
               "off_rush_plays": 25,
-              "def_pass": -0.2528375974575308,
+              "def_pass": -0.25283759745753076,
               "def_pass_plays": 41,
-              "def_rush": -0.04155298097453873,
+              "def_rush": -0.041552980974538745,
               "def_rush_plays": 26
             },
             "7": {
@@ -400132,13 +400272,13 @@
               "off_plays": 78,
               "def": -0.09418354943399239,
               "def_plays": 83,
-              "off_pass": 0.040357933350311966,
+              "off_pass": 0.04035793335031198,
               "off_pass_plays": 30,
               "off_rush": -0.06540917314377392,
               "off_rush_plays": 25,
-              "def_pass": -0.16462800286092877,
+              "def_pass": -0.16462800286092874,
               "def_pass_plays": 30,
-              "def_rush": -0.25517973783225056,
+              "def_rush": -0.2551797378322506,
               "def_rush_plays": 34
             },
             "9": {
@@ -400192,7 +400332,7 @@
               "off_pass_plays": 49,
               "off_rush": -0.07758726839204057,
               "off_rush_plays": 26,
-              "def_pass": -0.09881900941835185,
+              "def_pass": -0.0988190094183519,
               "def_pass_plays": 27,
               "def_rush": 0.0018834054572864675,
               "def_rush_plays": 33
@@ -400200,7 +400340,7 @@
             "13": {
               "off": -0.001794193052249149,
               "off_plays": 78,
-              "def": -0.024110595740686403,
+              "def": -0.024110595740686396,
               "def_plays": 71,
               "off_pass": 0.06552704226896686,
               "off_pass_plays": 40,
@@ -400224,6 +400364,20 @@
               "def_pass_plays": 20,
               "def_rush": -0.34261218295131624,
               "def_rush_plays": 35
+            },
+            "15": {
+              "off": -0.29011035754159725,
+              "off_plays": 76,
+              "def": 0.1650975402220701,
+              "def_plays": 85,
+              "off_pass": -0.2978280667207347,
+              "off_pass_plays": 46,
+              "off_rush": -0.49623976069853737,
+              "off_rush_plays": 12,
+              "def_pass": 0.40276613939660927,
+              "def_pass_plays": 24,
+              "def_rush": 0.054472682907320824,
+              "def_rush_plays": 43
             }
           }
         },
@@ -400365,7 +400519,7 @@
               "off_pass_plays": 23,
               "off_rush": 0.01778456488479019,
               "off_rush_plays": 32,
-              "def_pass": 0.22761965825146377,
+              "def_pass": 0.22761965825146388,
               "def_pass_plays": 37,
               "def_rush": 0.15006422826940685,
               "def_rush_plays": 26
@@ -400411,6 +400565,20 @@
               "def_pass_plays": 30,
               "def_rush": 0.36592449373434427,
               "def_rush_plays": 15
+            },
+            "15": {
+              "off": -0.0656903512516294,
+              "off_plays": 80,
+              "def": 0.007096670792540455,
+              "def_plays": 87,
+              "off_pass": -0.24564180841400549,
+              "off_pass_plays": 34,
+              "off_rush": 0.049621757420249414,
+              "off_rush_plays": 24,
+              "def_pass": -0.06818639018221583,
+              "def_pass_plays": 41,
+              "def_rush": -0.006060949677269786,
+              "def_rush_plays": 28
             }
           }
         },
@@ -400468,15 +400636,15 @@
               "off_pass_plays": 28,
               "off_rush": 0.05787311697130118,
               "off_rush_plays": 25,
-              "def_pass": -0.09772044002828739,
+              "def_pass": -0.09772044002828736,
               "def_pass_plays": 56,
-              "def_rush": 0.2372368832344448,
+              "def_rush": 0.23723688323444475,
               "def_rush_plays": 15
             },
             "5": {
-              "off": 0.0026155695346811664,
+              "off": 0.0026155695346811573,
               "off_plays": 94,
-              "def": 0.021835179490340823,
+              "def": 0.02183517949034083,
               "def_plays": 79,
               "off_pass": 0.22266278647674165,
               "off_pass_plays": 41,
@@ -400492,9 +400660,9 @@
               "off_plays": 86,
               "def": -0.2414028238861372,
               "def_plays": 81,
-              "off_pass": 0.2528375974575308,
+              "off_pass": 0.25283759745753076,
               "off_pass_plays": 41,
-              "off_rush": 0.04155298097453873,
+              "off_rush": 0.041552980974538745,
               "off_rush_plays": 26,
               "def_pass": -0.3259171652000029,
               "def_pass_plays": 34,
@@ -400586,18 +400754,32 @@
               "def_rush_plays": 24
             },
             "14": {
-              "off": -0.004596642553521607,
+              "off": -0.004596642553521618,
               "off_plays": 77,
-              "def": 0.23260167848588895,
+              "def": 0.23260167848588897,
               "def_plays": 72,
               "off_pass": 0.06961282998605915,
               "off_pass_plays": 28,
-              "off_rush": -0.059992239027516894,
+              "off_rush": -0.05999223902751692,
               "off_rush_plays": 34,
               "def_pass": 0.27119993496218064,
               "def_pass_plays": 32,
               "def_rush": 0.33300231782148876,
               "def_rush_plays": 21
+            },
+            "15": {
+              "off": -0.1650975402220701,
+              "off_plays": 85,
+              "def": 0.29011035754159725,
+              "def_plays": 76,
+              "off_pass": -0.40276613939660927,
+              "off_pass_plays": 24,
+              "off_rush": -0.054472682907320824,
+              "off_rush_plays": 43,
+              "def_pass": 0.2978280667207347,
+              "def_pass_plays": 46,
+              "def_rush": 0.49623976069853737,
+              "def_rush_plays": 12
             }
           }
         },
@@ -400693,13 +400875,13 @@
               "off_plays": 88,
               "def": -0.10224739498321456,
               "def_plays": 79,
-              "off_pass": 0.23072808901505742,
+              "off_pass": 0.2307280890150574,
               "off_pass_plays": 43,
-              "off_rush": -0.008669556780356363,
+              "off_rush": -0.008669556780356288,
               "off_rush_plays": 24,
               "def_pass": -0.1841409219394696,
               "def_pass_plays": 34,
-              "def_rush": -0.026871050069152934,
+              "def_rush": -0.026871050069152892,
               "def_rush_plays": 22
             },
             "9": {
@@ -400723,7 +400905,7 @@
               "def_plays": 94,
               "off_pass": 0.34170255382224757,
               "off_pass_plays": 36,
-              "off_rush": 0.011380784768501186,
+              "off_rush": 0.011380784768501153,
               "off_rush_plays": 27,
               "def_pass": 0.3792495677249917,
               "def_pass_plays": 46,
@@ -400796,7 +400978,7 @@
               "off_plays": 73,
               "def": -0.13542543733936374,
               "def_plays": 76,
-              "off_pass": -0.25248074659019093,
+              "off_pass": -0.2524807465901909,
               "off_pass_plays": 28,
               "off_rush": -0.07471481560358827,
               "off_rush_plays": 28,
@@ -400972,6 +401154,20 @@
               "def_pass_plays": 29,
               "def_rush": -0.07105964937358801,
               "def_rush_plays": 31
+            },
+            "15": {
+              "off": 0.16879337670017483,
+              "off_plays": 79,
+              "def": -0.11839981773072268,
+              "def_plays": 68,
+              "off_pass": 0.2338073435241209,
+              "off_pass_plays": 28,
+              "off_rush": 0.16221854526096768,
+              "off_rush_plays": 35,
+              "def_pass": -0.0238010414806565,
+              "def_pass_plays": 28,
+              "def_rush": -0.34392248695549954,
+              "def_rush_plays": 24
             }
           }
         },
@@ -401011,9 +401207,9 @@
               "off_plays": 85,
               "def": 0.04498473396481809,
               "def_plays": 80,
-              "off_pass": -0.15779170439234436,
+              "off_pass": -0.15779170439234433,
               "off_pass_plays": 36,
-              "off_rush": 0.04602941889946334,
+              "off_rush": 0.04602941889946331,
               "off_rush_plays": 28,
               "def_pass": 0.11992491226766187,
               "def_pass_plays": 30,
@@ -401045,7 +401241,7 @@
               "off_rush_plays": 34,
               "def_pass": 0.168101352982722,
               "def_pass_plays": 28,
-              "def_rush": 0.18425809248444472,
+              "def_rush": 0.18425809248444464,
               "def_rush_plays": 29
             },
             "6": {
@@ -401099,7 +401295,7 @@
               "off_pass_plays": 20,
               "off_rush": 0.06002719801428341,
               "off_rush_plays": 34,
-              "def_pass": 0.05041269058945829,
+              "def_pass": 0.05041269058945831,
               "def_pass_plays": 50,
               "def_rush": 0.04323319690333143,
               "def_rush_plays": 15
@@ -401137,9 +401333,9 @@
               "off_plays": 65,
               "def": -0.05751093996724717,
               "def_plays": 80,
-              "off_pass": 0.023269612571705345,
+              "off_pass": 0.023269612571705314,
               "off_pass_plays": 30,
-              "off_rush": -0.16578672029267524,
+              "off_rush": -0.1657867202926752,
               "off_rush_plays": 22,
               "def_pass": -0.22296800756458657,
               "def_pass_plays": 28,
@@ -401260,7 +401456,7 @@
               "off_rush_plays": 20,
               "def_pass": -0.2482082447389486,
               "def_pass_plays": 35,
-              "def_rush": -0.03153527619416631,
+              "def_rush": -0.03153527619416633,
               "def_rush_plays": 26
             },
             "7": {
@@ -401282,7 +401478,7 @@
               "off_plays": 82,
               "def": -0.15081417957309878,
               "def_plays": 81,
-              "off_pass": 0.5184524666322499,
+              "off_pass": 0.51845246663225,
               "off_pass_plays": 27,
               "off_rush": -0.08296802412778626,
               "off_rush_plays": 31,
@@ -401338,9 +401534,9 @@
               "off_plays": 73,
               "def": 0.06891244491087498,
               "def_plays": 83,
-              "off_pass": 0.08370815681829817,
+              "off_pass": 0.08370815681829825,
               "off_pass_plays": 21,
-              "off_rush": -0.20635858448254452,
+              "off_rush": -0.20635858448254457,
               "off_rush_plays": 29,
               "def_pass": -0.13347819879347206,
               "def_pass_plays": 40,
@@ -401360,6 +401556,20 @@
               "def_pass_plays": 30,
               "def_rush": -0.25956693292918614,
               "def_rush_plays": 23
+            },
+            "15": {
+              "off": 0.024406163070307435,
+              "off_plays": 82,
+              "def": -0.0692908914054876,
+              "def_plays": 79,
+              "off_pass": 0.04139482191812251,
+              "off_pass_plays": 29,
+              "off_rush": 0.1374227258789097,
+              "off_rush_plays": 31,
+              "def_pass": -0.17465107983583716,
+              "def_pass_plays": 42,
+              "def_rush": -0.07999854917971032,
+              "def_rush_plays": 19
             }
           }
         },
@@ -401483,7 +401693,7 @@
               "off_plays": 84,
               "def": 0.2100724411297611,
               "def_plays": 77,
-              "off_pass": -0.22761965825146377,
+              "off_pass": -0.22761965825146388,
               "off_pass_plays": 37,
               "off_rush": -0.15006422826940685,
               "off_rush_plays": 26,
@@ -401531,7 +401741,7 @@
               "off_rush_plays": 18,
               "def_pass": -0.5427951860796676,
               "def_pass_plays": 30,
-              "def_rush": 0.009376137373660996,
+              "def_rush": 0.009376137373660984,
               "def_rush_plays": 37
             },
             "14": {
@@ -401539,14 +401749,28 @@
               "off_plays": 96,
               "def": -0.04997079896203606,
               "def_plays": 75,
-              "off_pass": -0.007521055143871595,
+              "off_pass": -0.007521055143871616,
               "off_pass_plays": 44,
-              "off_rush": -0.10977623471698526,
+              "off_rush": -0.10977623471698521,
               "off_rush_plays": 30,
               "def_pass": -0.019197200747020096,
               "def_pass_plays": 26,
               "def_rush": -0.049017888462765245,
               "def_rush_plays": 29
+            },
+            "15": {
+              "off": -0.14582891124321654,
+              "off_plays": 54,
+              "def": -0.13409491509633317,
+              "def_plays": 88,
+              "off_pass": -0.1792621746945302,
+              "off_pass_plays": 19,
+              "off_rush": -0.09253461982019943,
+              "off_rush_plays": 21,
+              "def_pass": -0.2540281798384019,
+              "def_pass_plays": 34,
+              "def_rush": -0.18111439273629232,
+              "def_rush_plays": 35
             }
           }
         },
@@ -401554,11 +401778,11 @@
           "team": "MIN",
           "weeks": {
             "1": {
-              "off": 0.06990175980837791,
+              "off": 0.0699017598083779,
               "off_plays": 84,
-              "def": 0.10480039852100749,
+              "def": 0.1048003985210075,
               "def_plays": 89,
-              "off_pass": 0.07197419855274166,
+              "off_pass": 0.07197419855274159,
               "off_pass_plays": 28,
               "off_rush": -0.007808287112106501,
               "off_rush_plays": 31,
@@ -401616,7 +401840,7 @@
               "def_plays": 61,
               "off_pass": -0.03626847614901208,
               "off_pass_plays": 31,
-              "off_rush": -0.09622711707439567,
+              "off_rush": -0.09622711707439564,
               "off_rush_plays": 33,
               "def_pass": 0.3270994954761728,
               "def_pass_plays": 26,
@@ -401702,9 +401926,9 @@
               "off_pass_plays": 30,
               "off_rush": 0.045619627470599534,
               "off_rush_plays": 23,
-              "def_pass": 0.3338547014265722,
+              "def_pass": 0.3338547014265721,
               "def_pass_plays": 24,
-              "def_rush": -0.11069549402346962,
+              "def_rush": -0.11069549402346959,
               "def_rush_plays": 38
             },
             "13": {
@@ -401734,6 +401958,20 @@
               "def_pass_plays": 36,
               "def_rush": 0.21198084641029757,
               "def_rush_plays": 22
+            },
+            "15": {
+              "off": -0.04060259278491826,
+              "off_plays": 89,
+              "def": -0.022488390130584304,
+              "def_plays": 73,
+              "off_pass": -0.1386954399041076,
+              "off_pass_plays": 50,
+              "off_rush": 0.0355544440925211,
+              "off_rush_plays": 18,
+              "def_pass": -0.04913825319278392,
+              "def_pass_plays": 27,
+              "def_rush": -0.04994809341966533,
+              "def_rush_plays": 28
             }
           }
         },
@@ -401743,7 +401981,7 @@
             "1": {
               "off": -0.04177419993722794,
               "off_plays": 85,
-              "def": 0.025829264978249996,
+              "def": 0.02582926497825001,
               "def_plays": 68,
               "off_pass": -0.13501807125500653,
               "off_pass_plays": 36,
@@ -401787,9 +402025,9 @@
               "off_plays": 90,
               "def": -0.06296833259650414,
               "def_plays": 74,
-              "off_pass": 0.2252583784075678,
+              "off_pass": 0.22525837840756785,
               "off_pass_plays": 39,
-              "off_rush": 0.06054978653203746,
+              "off_rush": 0.06054978653203744,
               "off_rush_plays": 33,
               "def_pass": -0.05256174366086485,
               "def_pass_plays": 35,
@@ -401831,7 +402069,7 @@
               "def_plays": 85,
               "off_pass": 0.3336809289490195,
               "off_pass_plays": 32,
-              "off_rush": -0.06652186928960405,
+              "off_rush": -0.06652186928960402,
               "off_rush_plays": 17,
               "def_pass": -0.2807952307376189,
               "def_pass_plays": 36,
@@ -401861,7 +402099,7 @@
               "off_pass_plays": 46,
               "off_rush": 0.14063052509903007,
               "off_rush_plays": 16,
-              "def_pass": -0.56156497799329,
+              "def_pass": -0.5615649779932899,
               "def_pass_plays": 32,
               "def_rush": 0.08712636542690771,
               "def_rush_plays": 33
@@ -401899,11 +402137,11 @@
               "off_plays": 80,
               "def": -0.08154507753601996,
               "def_plays": 77,
-              "off_pass": 0.06036913999514817,
+              "off_pass": 0.060369139995148195,
               "off_pass_plays": 31,
               "off_rush": 0.09504621718734046,
               "off_rush_plays": 26,
-              "def_pass": -0.08041375606770368,
+              "def_pass": -0.08041375606770365,
               "def_pass_plays": 31,
               "def_rush": -0.05595186443064491,
               "def_rush_plays": 26
@@ -401980,7 +402218,7 @@
               "off_rush_plays": 19,
               "def_pass": -0.39875993234651486,
               "def_pass_plays": 21,
-              "def_rush": -0.33428729058344253,
+              "def_rush": -0.3342872905834426,
               "def_rush_plays": 33
             },
             "5": {
@@ -401994,7 +402232,7 @@
               "off_rush_plays": 17,
               "def_pass": 0.03626847614901208,
               "def_pass_plays": 31,
-              "def_rush": 0.09622711707439567,
+              "def_rush": 0.09622711707439564,
               "def_rush_plays": 33
             },
             "6": {
@@ -402108,6 +402346,20 @@
               "def_pass_plays": 32,
               "def_rush": -0.29251872031278303,
               "def_rush_plays": 39
+            },
+            "15": {
+              "off": 0.015293444475484863,
+              "off_plays": 84,
+              "def": 0.15425265121399528,
+              "def_plays": 86,
+              "off_pass": -0.06420810702922708,
+              "off_pass_plays": 40,
+              "off_rush": 0.16292564550963726,
+              "off_rush_plays": 26,
+              "def_pass": 0.5669007212244787,
+              "def_pass_plays": 35,
+              "def_rush": -0.22705699989232883,
+              "def_rush_plays": 28
             }
           }
         },
@@ -402165,9 +402417,9 @@
               "off_pass_plays": 34,
               "off_rush": -0.24093572153500073,
               "off_rush_plays": 29,
-              "def_pass": 0.4062117741228628,
+              "def_pass": 0.40621177412286275,
               "def_pass_plays": 37,
-              "def_rush": -0.09889735748799461,
+              "def_rush": -0.09889735748799454,
               "def_rush_plays": 26
             },
             "5": {
@@ -402203,11 +402455,11 @@
               "off_plays": 83,
               "def": 0.012406933485325082,
               "def_plays": 78,
-              "off_pass": 0.16462800286092877,
+              "off_pass": 0.16462800286092874,
               "off_pass_plays": 30,
-              "off_rush": 0.25517973783225056,
+              "off_rush": 0.2551797378322506,
               "off_rush_plays": 34,
-              "def_pass": -0.040357933350311966,
+              "def_pass": -0.04035793335031198,
               "def_pass_plays": 30,
               "def_rush": 0.06540917314377392,
               "def_rush_plays": 25
@@ -402295,6 +402547,20 @@
               "def_pass_plays": 21,
               "def_rush": 0.07054684135595778,
               "def_rush_plays": 30
+            },
+            "15": {
+              "off": 0.08211025587187368,
+              "off_plays": 73,
+              "def": -0.00010725352633508513,
+              "def_plays": 72,
+              "off_pass": 0.4209857626153129,
+              "off_pass_plays": 19,
+              "off_rush": 0.11737599097172657,
+              "off_rush_plays": 34,
+              "def_pass": 0.1026116896983902,
+              "def_pass_plays": 27,
+              "def_rush": 0.10453792038402068,
+              "def_rush_plays": 28
             }
           }
         },
@@ -402408,7 +402674,7 @@
               "off_pass_plays": 34,
               "off_rush": 0.15234451494309337,
               "off_rush_plays": 27,
-              "def_pass": -0.5184524666322499,
+              "def_pass": -0.51845246663225,
               "def_pass_plays": 27,
               "def_rush": 0.08296802412778626,
               "def_rush_plays": 31
@@ -402482,6 +402748,20 @@
               "def_pass_plays": 41,
               "def_rush": 0.16432240585250665,
               "def_rush_plays": 19
+            },
+            "15": {
+              "off": 0.07115312718939307,
+              "off_plays": 87,
+              "def": 0.1998445749702211,
+              "def_plays": 85,
+              "off_pass": 0.43746434198427814,
+              "off_pass_plays": 27,
+              "off_rush": -0.2128022372422223,
+              "off_rush_plays": 40,
+              "def_pass": 0.04338813420623028,
+              "def_pass_plays": 42,
+              "def_rush": 0.39305668536884814,
+              "def_rush_plays": 24
             }
           }
         },
@@ -402495,7 +402775,7 @@
               "def_plays": 90,
               "off_pass": 0.07610581653039072,
               "off_pass_plays": 28,
-              "off_rush": 0.08184481430113762,
+              "off_rush": 0.08184481430113766,
               "off_rush_plays": 23,
               "def_pass": -0.0985373592765123,
               "def_pass_plays": 36,
@@ -402545,9 +402825,9 @@
               "def_rush_plays": 24
             },
             "5": {
-              "off": -0.021835179490340823,
+              "off": -0.02183517949034083,
               "off_plays": 79,
-              "def": -0.0026155695346811664,
+              "def": -0.0026155695346811573,
               "def_plays": 94,
               "off_pass": 0.006150512990412106,
               "off_pass_plays": 41,
@@ -402619,7 +402899,7 @@
               "off_plays": 68,
               "def": 0.112823808650884,
               "def_plays": 90,
-              "off_pass": -0.20906181385171743,
+              "off_pass": -0.20906181385171738,
               "off_pass_plays": 24,
               "off_rush": -0.08681045961848487,
               "off_rush_plays": 24,
@@ -402700,7 +402980,7 @@
               "off_rush_plays": 18,
               "def_pass": 0.47686458806124077,
               "def_pass_plays": 26,
-              "def_rush": 0.0824884781950431,
+              "def_rush": 0.08248847819504312,
               "def_rush_plays": 31
             },
             "2": {
@@ -402824,7 +403104,7 @@
               "off_pass_plays": 49,
               "off_rush": -0.07326843508864696,
               "off_rush_plays": 20,
-              "def_pass": 0.20906181385171743,
+              "def_pass": 0.20906181385171738,
               "def_pass_plays": 24,
               "def_rush": 0.08681045961848487,
               "def_rush_plays": 24
@@ -402844,7 +403124,7 @@
               "def_rush_plays": 26
             },
             "13": {
-              "off": 0.024110595740686403,
+              "off": 0.024110595740686396,
               "off_plays": 71,
               "def": 0.001794193052249149,
               "def_plays": 78,
@@ -402858,9 +403138,9 @@
               "def_rush_plays": 18
             },
             "14": {
-              "off": -0.23260167848588895,
+              "off": -0.23260167848588897,
               "off_plays": 72,
-              "def": 0.004596642553521607,
+              "def": 0.004596642553521618,
               "def_plays": 77,
               "off_pass": -0.27119993496218064,
               "off_pass_plays": 32,
@@ -402868,8 +403148,22 @@
               "off_rush_plays": 21,
               "def_pass": -0.06961282998605915,
               "def_pass_plays": 28,
-              "def_rush": 0.059992239027516894,
+              "def_rush": 0.05999223902751692,
               "def_rush_plays": 34
+            },
+            "15": {
+              "off": -0.13713504557687672,
+              "off_plays": 99,
+              "def": 0.15234055204116226,
+              "def_plays": 86,
+              "off_pass": -0.19273376147532162,
+              "off_pass_plays": 44,
+              "off_rush": -0.09560216068134368,
+              "off_rush_plays": 33,
+              "def_pass": 0.17107699633479007,
+              "def_pass_plays": 40,
+              "def_rush": 0.19253375428609096,
+              "def_rush_plays": 21
             }
           }
         },
@@ -402877,7 +403171,7 @@
           "team": "SEA",
           "weeks": {
             "1": {
-              "off": -0.025829264978249996,
+              "off": -0.02582926497825001,
               "off_plays": 68,
               "def": 0.04177419993722794,
               "def_plays": 85,
@@ -402957,7 +403251,7 @@
               "off_rush_plays": 26,
               "def_pass": 0.15993450036828563,
               "def_pass_plays": 29,
-              "def_rush": 0.030347102817915216,
+              "def_rush": 0.030347102817915222,
               "def_rush_plays": 27
             },
             "7": {
@@ -402997,7 +403291,7 @@
               "off_pass_plays": 28,
               "off_rush": -0.004734644146765619,
               "off_rush_plays": 30,
-              "def_pass": 0.15515143974316595,
+              "def_pass": 0.15515143974316592,
               "def_pass_plays": 33,
               "def_rush": 0.14188873600048066,
               "def_rush_plays": 18
@@ -403086,7 +403380,7 @@
               "off_pass_plays": 34,
               "off_rush": 0.16293377673847337,
               "off_rush_plays": 30,
-              "def_pass": 0.25248074659019093,
+              "def_pass": 0.2524807465901909,
               "def_pass_plays": 28,
               "def_rush": 0.07471481560358827,
               "def_rush_plays": 28
@@ -403116,7 +403410,7 @@
               "off_rush_plays": 22,
               "def_pass": -0.17234721861160213,
               "def_pass_plays": 53,
-              "def_rush": -0.06975776482517014,
+              "def_rush": -0.06975776482517013,
               "def_rush_plays": 27
             },
             "4": {
@@ -403150,7 +403444,7 @@
             "6": {
               "off": 0.08372467721504111,
               "off_plays": 77,
-              "def": -0.030669153130807043,
+              "def": -0.030669153130807036,
               "def_plays": 80,
               "off_pass": -0.031034504519885937,
               "off_pass_plays": 31,
@@ -403343,9 +403637,9 @@
               "off_pass_plays": 26,
               "off_rush": 0.10985308619702176,
               "off_rush_plays": 37,
-              "def_pass": 0.07396960712307313,
+              "def_pass": 0.07396960712307317,
               "def_pass_plays": 43,
-              "def_rush": -0.09344989387994929,
+              "def_rush": -0.09344989387994942,
               "def_rush_plays": 13
             },
             "6": {
@@ -403441,9 +403735,9 @@
               "off_pass_plays": 28,
               "off_rush": -0.032701474141784086,
               "off_rush_plays": 35,
-              "def_pass": -0.023269612571705345,
+              "def_pass": -0.023269612571705314,
               "def_pass_plays": 30,
-              "def_rush": 0.16578672029267524,
+              "def_rush": 0.1657867202926752,
               "def_rush_plays": 22
             },
             "14": {
@@ -403459,6 +403753,20 @@
               "def_pass_plays": 30,
               "def_rush": 0.002931945860494132,
               "def_rush_plays": 22
+            },
+            "15": {
+              "off": -0.15425265121399528,
+              "off_plays": 86,
+              "def": -0.015293444475484863,
+              "def_plays": 84,
+              "off_pass": -0.5669007212244787,
+              "off_pass_plays": 35,
+              "off_rush": 0.22705699989232883,
+              "off_rush_plays": 28,
+              "def_pass": 0.06420810702922708,
+              "def_pass_plays": 40,
+              "def_rush": -0.16292564550963726,
+              "def_rush_plays": 26
             }
           }
         },
@@ -403528,11 +403836,11 @@
               "def_plays": 80,
               "off_pass": -0.350915024845576,
               "off_pass_plays": 40,
-              "off_rush": -0.24918215156435317,
+              "off_rush": -0.2491821515643531,
               "off_rush_plays": 18,
               "def_pass": -0.24180365516301683,
               "def_pass_plays": 36,
-              "def_rush": 0.10487371141972619,
+              "def_rush": 0.10487371141972623,
               "def_rush_plays": 25
             },
             "6": {
@@ -403596,9 +403904,9 @@
               "off_plays": 90,
               "def": -0.3391045894430821,
               "def_plays": 80,
-              "off_pass": 0.05479254600539481,
+              "off_pass": 0.05479254600539486,
               "off_pass_plays": 34,
-              "off_rush": 0.03591576417040589,
+              "off_rush": 0.03591576417040584,
               "off_rush_plays": 28,
               "def_pass": -0.5943797520130785,
               "def_pass_plays": 34,
@@ -403644,8 +403952,22 @@
               "off_rush_plays": 24,
               "def_pass": -0.29543471514574365,
               "def_pass_plays": 35,
-              "def_rush": -0.005191689445876298,
+              "def_rush": -0.005191689445876353,
               "def_rush_plays": 28
+            },
+            "15": {
+              "off": -0.007096670792540455,
+              "off_plays": 87,
+              "def": 0.0656903512516294,
+              "def_plays": 80,
+              "off_pass": 0.06818639018221583,
+              "off_pass_plays": 41,
+              "off_rush": 0.006060949677269786,
+              "off_rush_plays": 28,
+              "def_pass": 0.24564180841400549,
+              "def_pass_plays": 34,
+              "def_rush": -0.049621757420249414,
+              "def_rush_plays": 24
             }
           }
         },
@@ -403663,7 +403985,7 @@
               "off_rush_plays": 32,
               "def_pass": -0.07610581653039072,
               "def_pass_plays": 28,
-              "def_rush": -0.08184481430113762,
+              "def_rush": -0.08184481430113766,
               "def_rush_plays": 23
             },
             "2": {
@@ -403723,7 +404045,7 @@
               "def_rush_plays": 27
             },
             "6": {
-              "off": 0.030669153130807043,
+              "off": 0.030669153130807036,
               "off_plays": 80,
               "def": -0.08372467721504111,
               "def_plays": 77,
@@ -403833,6 +404155,20 @@
               "def_pass_plays": 52,
               "def_rush": 0.1483752827211785,
               "def_rush_plays": 27
+            },
+            "15": {
+              "off": -0.12161086770900638,
+              "off_plays": 65,
+              "def": 0.058460909726912494,
+              "def_plays": 92,
+              "off_pass": 0.2099288530099441,
+              "off_pass_plays": 26,
+              "off_rush": -0.3161250152793917,
+              "off_rush_plays": 23,
+              "def_pass": -0.07349594085250176,
+              "def_pass_plays": 40,
+              "def_rush": 0.060148503604495564,
+              "def_rush_plays": 35
             }
           }
         }
@@ -404067,8 +404403,8 @@
           "week": 1,
           "team": "GB",
           "opp": "MIN",
-          "off_epa_pp": -0.10480039852100749,
-          "def_epa_pp": -0.06990175980837791,
+          "off_epa_pp": -0.1048003985210075,
+          "def_epa_pp": -0.0699017598083779,
           "off_plays": 89,
           "def_plays": 84,
           "points_for": 22,
@@ -404081,8 +404417,8 @@
           "week": 1,
           "team": "MIN",
           "opp": "GB",
-          "off_epa_pp": 0.06990175980837791,
-          "def_epa_pp": 0.10480039852100749,
+          "off_epa_pp": 0.0699017598083779,
+          "def_epa_pp": 0.1048003985210075,
           "off_plays": 84,
           "def_plays": 89,
           "points_for": 39,
@@ -404124,12 +404460,12 @@
           "team": "NE",
           "opp": "SEA",
           "off_epa_pp": -0.04177419993722794,
-          "def_epa_pp": 0.025829264978249996,
+          "def_epa_pp": 0.02582926497825001,
           "off_plays": 85,
           "def_plays": 68,
           "points_for": 10,
           "points_against": 13,
-          "net_epa_pp": -0.015944934958977943,
+          "net_epa_pp": -0.01594493495897793,
           "plays": 153
         },
         {
@@ -404137,13 +404473,13 @@
           "week": 1,
           "team": "SEA",
           "opp": "NE",
-          "off_epa_pp": -0.025829264978249996,
+          "off_epa_pp": -0.02582926497825001,
           "def_epa_pp": 0.04177419993722794,
           "off_plays": 68,
           "def_plays": 85,
           "points_for": 13,
           "points_against": 10,
-          "net_epa_pp": 0.015944934958977943,
+          "net_epa_pp": 0.01594493495897793,
           "plays": 153
         },
         {
@@ -405971,8 +406307,8 @@
           "week": 5,
           "team": "JAX",
           "opp": "PHI",
-          "off_epa_pp": 0.0026155695346811664,
-          "def_epa_pp": 0.021835179490340823,
+          "off_epa_pp": 0.0026155695346811573,
+          "def_epa_pp": 0.02183517949034083,
           "off_plays": 94,
           "def_plays": 79,
           "points_for": 19,
@@ -405985,8 +406321,8 @@
           "week": 5,
           "team": "PHI",
           "opp": "JAX",
-          "off_epa_pp": -0.021835179490340823,
-          "def_epa_pp": -0.0026155695346811664,
+          "off_epa_pp": -0.02183517949034083,
+          "def_epa_pp": -0.0026155695346811573,
           "off_plays": 79,
           "def_plays": 94,
           "points_for": 17,
@@ -406420,12 +406756,12 @@
           "team": "SF",
           "opp": "WAS",
           "off_epa_pp": 0.08372467721504111,
-          "def_epa_pp": -0.030669153130807043,
+          "def_epa_pp": -0.030669153130807036,
           "off_plays": 77,
           "def_plays": 80,
           "points_for": 23,
           "points_against": 17,
-          "net_epa_pp": 0.053055524084234064,
+          "net_epa_pp": 0.05305552408423407,
           "plays": 157
         },
         {
@@ -406433,13 +406769,13 @@
           "week": 6,
           "team": "WAS",
           "opp": "SF",
-          "off_epa_pp": 0.030669153130807043,
+          "off_epa_pp": 0.030669153130807036,
           "def_epa_pp": -0.08372467721504111,
           "off_plays": 80,
           "def_plays": 77,
           "points_for": 17,
           "points_against": 23,
-          "net_epa_pp": -0.053055524084234064,
+          "net_epa_pp": -0.05305552408423407,
           "plays": 157
         },
         {
@@ -409024,12 +409360,12 @@
           "team": "HOU",
           "opp": "PIT",
           "off_epa_pp": -0.001794193052249149,
-          "def_epa_pp": -0.024110595740686403,
+          "def_epa_pp": -0.024110595740686396,
           "off_plays": 78,
           "def_plays": 71,
           "points_for": 10,
           "points_against": 13,
-          "net_epa_pp": -0.025904788792935552,
+          "net_epa_pp": -0.025904788792935545,
           "plays": 149
         },
         {
@@ -409037,13 +409373,13 @@
           "week": 13,
           "team": "PIT",
           "opp": "HOU",
-          "off_epa_pp": 0.024110595740686403,
+          "off_epa_pp": 0.024110595740686396,
           "def_epa_pp": 0.001794193052249149,
           "off_plays": 71,
           "def_plays": 78,
           "points_for": 13,
           "points_against": 10,
-          "net_epa_pp": 0.025904788792935552,
+          "net_epa_pp": 0.025904788792935545,
           "plays": 149
         },
         {
@@ -409583,8 +409919,8 @@
           "week": 14,
           "team": "JAX",
           "opp": "PIT",
-          "off_epa_pp": -0.004596642553521607,
-          "def_epa_pp": 0.23260167848588895,
+          "off_epa_pp": -0.004596642553521618,
+          "def_epa_pp": 0.23260167848588897,
           "off_plays": 77,
           "def_plays": 72,
           "points_for": 27,
@@ -409597,8 +409933,8 @@
           "week": 14,
           "team": "PIT",
           "opp": "JAX",
-          "off_epa_pp": -0.23260167848588895,
-          "def_epa_pp": 0.004596642553521607,
+          "off_epa_pp": -0.23260167848588897,
+          "def_epa_pp": 0.004596642553521618,
           "off_plays": 72,
           "def_plays": 77,
           "points_for": 9,
@@ -409663,6 +409999,62 @@
           "plays": 165
         },
         {
+          "game_id": "2026_15_ATL_WAS",
+          "week": 15,
+          "team": "ATL",
+          "opp": "WAS",
+          "off_epa_pp": -0.058460909726912494,
+          "def_epa_pp": 0.12161086770900638,
+          "off_plays": 92,
+          "def_plays": 65,
+          "points_for": 22,
+          "points_against": 21,
+          "net_epa_pp": 0.06314995798209389,
+          "plays": 157
+        },
+        {
+          "game_id": "2026_15_ATL_WAS",
+          "week": 15,
+          "team": "WAS",
+          "opp": "ATL",
+          "off_epa_pp": -0.12161086770900638,
+          "def_epa_pp": 0.058460909726912494,
+          "off_plays": 65,
+          "def_plays": 92,
+          "points_for": 21,
+          "points_against": 22,
+          "net_epa_pp": -0.06314995798209389,
+          "plays": 157
+        },
+        {
+          "game_id": "2026_15_BAL_PIT",
+          "week": 15,
+          "team": "BAL",
+          "opp": "PIT",
+          "off_epa_pp": -0.15234055204116226,
+          "def_epa_pp": 0.13713504557687672,
+          "off_plays": 86,
+          "def_plays": 99,
+          "points_for": 13,
+          "points_against": 13,
+          "net_epa_pp": -0.015205506464285534,
+          "plays": 185
+        },
+        {
+          "game_id": "2026_15_BAL_PIT",
+          "week": 15,
+          "team": "PIT",
+          "opp": "BAL",
+          "off_epa_pp": -0.13713504557687672,
+          "def_epa_pp": 0.15234055204116226,
+          "off_plays": 99,
+          "def_plays": 86,
+          "points_for": 13,
+          "points_against": 13,
+          "net_epa_pp": 0.015205506464285534,
+          "plays": 185
+        },
+        {
           "game_id": "2026_15_CHI_BUF",
           "week": 15,
           "team": "BUF",
@@ -409689,6 +410081,286 @@
           "points_against": 34,
           "net_epa_pp": -0.07500606812106947,
           "plays": 164
+        },
+        {
+          "game_id": "2026_15_CIN_CAR",
+          "week": 15,
+          "team": "CAR",
+          "opp": "CIN",
+          "off_epa_pp": 0.2867003668283819,
+          "def_epa_pp": -0.03877259438048432,
+          "off_plays": 89,
+          "def_plays": 80,
+          "points_for": 45,
+          "points_against": 20,
+          "net_epa_pp": 0.2479277724478976,
+          "plays": 169
+        },
+        {
+          "game_id": "2026_15_CIN_CAR",
+          "week": 15,
+          "team": "CIN",
+          "opp": "CAR",
+          "off_epa_pp": 0.03877259438048432,
+          "def_epa_pp": -0.2867003668283819,
+          "off_plays": 80,
+          "def_plays": 89,
+          "points_for": 20,
+          "points_against": 45,
+          "net_epa_pp": -0.2479277724478976,
+          "plays": 169
+        },
+        {
+          "game_id": "2026_15_CLE_NYG",
+          "week": 15,
+          "team": "CLE",
+          "opp": "NYG",
+          "off_epa_pp": 0.00010725352633508513,
+          "def_epa_pp": -0.08211025587187368,
+          "off_plays": 72,
+          "def_plays": 73,
+          "points_for": 13,
+          "points_against": 21,
+          "net_epa_pp": -0.08200300234553859,
+          "plays": 145
+        },
+        {
+          "game_id": "2026_15_CLE_NYG",
+          "week": 15,
+          "team": "NYG",
+          "opp": "CLE",
+          "off_epa_pp": 0.08211025587187368,
+          "def_epa_pp": -0.00010725352633508513,
+          "off_plays": 73,
+          "def_plays": 72,
+          "points_for": 21,
+          "points_against": 13,
+          "net_epa_pp": 0.08200300234553859,
+          "plays": 145
+        },
+        {
+          "game_id": "2026_15_DAL_LA",
+          "week": 15,
+          "team": "DAL",
+          "opp": "LA",
+          "off_epa_pp": 0.11839981773072268,
+          "def_epa_pp": -0.16879337670017483,
+          "off_plays": 68,
+          "def_plays": 79,
+          "points_for": 23,
+          "points_against": 30,
+          "net_epa_pp": -0.05039355896945215,
+          "plays": 147
+        },
+        {
+          "game_id": "2026_15_DAL_LA",
+          "week": 15,
+          "team": "LA",
+          "opp": "DAL",
+          "off_epa_pp": 0.16879337670017483,
+          "def_epa_pp": -0.11839981773072268,
+          "off_plays": 79,
+          "def_plays": 68,
+          "points_for": 30,
+          "points_against": 23,
+          "net_epa_pp": 0.05039355896945215,
+          "plays": 147
+        },
+        {
+          "game_id": "2026_15_DEN_LV",
+          "week": 15,
+          "team": "DEN",
+          "opp": "LV",
+          "off_epa_pp": 0.0692908914054876,
+          "def_epa_pp": -0.024406163070307435,
+          "off_plays": 79,
+          "def_plays": 82,
+          "points_for": 31,
+          "points_against": 30,
+          "net_epa_pp": 0.04488472833518016,
+          "plays": 161
+        },
+        {
+          "game_id": "2026_15_DEN_LV",
+          "week": 15,
+          "team": "LV",
+          "opp": "DEN",
+          "off_epa_pp": 0.024406163070307435,
+          "def_epa_pp": -0.0692908914054876,
+          "off_plays": 82,
+          "def_plays": 79,
+          "points_for": 30,
+          "points_against": 31,
+          "net_epa_pp": -0.04488472833518016,
+          "plays": 161
+        },
+        {
+          "game_id": "2026_15_DET_MIN",
+          "week": 15,
+          "team": "DET",
+          "opp": "MIN",
+          "off_epa_pp": 0.022488390130584304,
+          "def_epa_pp": 0.04060259278491826,
+          "off_plays": 73,
+          "def_plays": 89,
+          "points_for": 27,
+          "points_against": 24,
+          "net_epa_pp": 0.06309098291550257,
+          "plays": 162
+        },
+        {
+          "game_id": "2026_15_DET_MIN",
+          "week": 15,
+          "team": "MIN",
+          "opp": "DET",
+          "off_epa_pp": -0.04060259278491826,
+          "def_epa_pp": -0.022488390130584304,
+          "off_plays": 89,
+          "def_plays": 73,
+          "points_for": 24,
+          "points_against": 27,
+          "net_epa_pp": -0.06309098291550257,
+          "plays": 162
+        },
+        {
+          "game_id": "2026_15_IND_TEN",
+          "week": 15,
+          "team": "IND",
+          "opp": "TEN",
+          "off_epa_pp": -0.0656903512516294,
+          "def_epa_pp": 0.007096670792540455,
+          "off_plays": 80,
+          "def_plays": 87,
+          "points_for": 14,
+          "points_against": 20,
+          "net_epa_pp": -0.05859368045908895,
+          "plays": 167
+        },
+        {
+          "game_id": "2026_15_IND_TEN",
+          "week": 15,
+          "team": "TEN",
+          "opp": "IND",
+          "off_epa_pp": -0.007096670792540455,
+          "def_epa_pp": 0.0656903512516294,
+          "off_plays": 87,
+          "def_plays": 80,
+          "points_for": 20,
+          "points_against": 14,
+          "net_epa_pp": 0.05859368045908895,
+          "plays": 167
+        },
+        {
+          "game_id": "2026_15_JAX_HOU",
+          "week": 15,
+          "team": "HOU",
+          "opp": "JAX",
+          "off_epa_pp": -0.29011035754159725,
+          "def_epa_pp": 0.1650975402220701,
+          "off_plays": 76,
+          "def_plays": 85,
+          "points_for": 10,
+          "points_against": 16,
+          "net_epa_pp": -0.12501281731952715,
+          "plays": 161
+        },
+        {
+          "game_id": "2026_15_JAX_HOU",
+          "week": 15,
+          "team": "JAX",
+          "opp": "HOU",
+          "off_epa_pp": -0.1650975402220701,
+          "def_epa_pp": 0.29011035754159725,
+          "off_plays": 85,
+          "def_plays": 76,
+          "points_for": 16,
+          "points_against": 10,
+          "net_epa_pp": 0.12501281731952715,
+          "plays": 161
+        },
+        {
+          "game_id": "2026_15_MIA_GB",
+          "week": 15,
+          "team": "GB",
+          "opp": "MIA",
+          "off_epa_pp": 0.13409491509633317,
+          "def_epa_pp": 0.14582891124321654,
+          "off_plays": 88,
+          "def_plays": 54,
+          "points_for": 28,
+          "points_against": 7,
+          "net_epa_pp": 0.2799238263395497,
+          "plays": 142
+        },
+        {
+          "game_id": "2026_15_MIA_GB",
+          "week": 15,
+          "team": "MIA",
+          "opp": "GB",
+          "off_epa_pp": -0.14582891124321654,
+          "def_epa_pp": -0.13409491509633317,
+          "off_plays": 54,
+          "def_plays": 88,
+          "points_for": 7,
+          "points_against": 28,
+          "net_epa_pp": -0.2799238263395497,
+          "plays": 142
+        },
+        {
+          "game_id": "2026_15_NO_TB",
+          "week": 15,
+          "team": "NO",
+          "opp": "TB",
+          "off_epa_pp": 0.015293444475484863,
+          "def_epa_pp": 0.15425265121399528,
+          "off_plays": 84,
+          "def_plays": 86,
+          "points_for": 32,
+          "points_against": 20,
+          "net_epa_pp": 0.16954609568948015,
+          "plays": 170
+        },
+        {
+          "game_id": "2026_15_NO_TB",
+          "week": 15,
+          "team": "TB",
+          "opp": "NO",
+          "off_epa_pp": -0.15425265121399528,
+          "def_epa_pp": -0.015293444475484863,
+          "off_plays": 86,
+          "def_plays": 84,
+          "points_for": 20,
+          "points_against": 32,
+          "net_epa_pp": -0.16954609568948015,
+          "plays": 170
+        },
+        {
+          "game_id": "2026_15_NYJ_ARI",
+          "week": 15,
+          "team": "ARI",
+          "opp": "NYJ",
+          "off_epa_pp": -0.1998445749702211,
+          "def_epa_pp": -0.07115312718939307,
+          "off_plays": 85,
+          "def_plays": 87,
+          "points_for": 14,
+          "points_against": 35,
+          "net_epa_pp": -0.27099770215961416,
+          "plays": 172
+        },
+        {
+          "game_id": "2026_15_NYJ_ARI",
+          "week": 15,
+          "team": "NYJ",
+          "opp": "ARI",
+          "off_epa_pp": 0.07115312718939307,
+          "def_epa_pp": 0.1998445749702211,
+          "off_plays": 87,
+          "def_plays": 85,
+          "points_for": 35,
+          "points_against": 14,
+          "net_epa_pp": 0.27099770215961416,
+          "plays": 172
         },
         {
           "game_id": "2026_15_SEA_PHI",
@@ -409749,6 +410421,6 @@
       ]
     }
   },
-  "generated_at": "2026-12-20T08:59:15Z",
-  "git_sha": "877be2d7c0a30ea8a493700ccf48557f133470df"
+  "generated_at": "2026-12-21T10:03:05Z",
+  "git_sha": "0d3f27e92dc28a1e6a8b070df76e765f57755a5c"
 }

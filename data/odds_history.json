@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:54:14Z",
+  "generated_at": "2026-12-21T10:03:08Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -19324,6 +19324,69 @@
       "total": 53.5,
       "source": "nflverse",
       "updated_at": "2026-12-21T03:54:14Z"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NE_KC",
+      "spread": 10.5,
+      "total": 37.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T10:03:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_HOU_PHI",
+      "spread": -6.5,
+      "total": 37.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T10:03:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_GB_CHI",
+      "spread": 3.5,
+      "total": 48.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T10:03:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_BUF_DEN",
+      "spread": -3.0,
+      "total": 50.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T10:03:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_WAS_MIN",
+      "spread": 6.5,
+      "total": 42.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T10:03:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_ARI_NO",
+      "spread": 6.0,
+      "total": 44.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T10:03:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_SF_KC",
+      "spread": -2.5,
+      "total": 48.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T10:03:08Z"
     }
   ]
 }
