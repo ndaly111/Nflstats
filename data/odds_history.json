@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:03:08Z",
+  "generated_at": "2026-12-21T14:11:06Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -19387,6 +19387,42 @@
       "total": 48.5,
       "source": "nflverse",
       "updated_at": "2026-12-21T10:03:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_HOU_PHI",
+      "spread": -7.0,
+      "total": 36.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T14:11:06Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_BUF_DEN",
+      "spread": -3.0,
+      "total": 51.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T14:11:06Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_CAR_PIT",
+      "spread": -1.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T14:11:06Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_SF_KC",
+      "spread": -3.0,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-21T14:11:06Z"
     }
   ]
 }
