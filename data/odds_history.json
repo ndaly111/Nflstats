@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:43:33Z",
+  "generated_at": "2026-12-23T04:43:53Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -19783,6 +19783,15 @@
       "total": 46.5,
       "source": "nflverse",
       "updated_at": "2026-12-22T22:43:33Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_CAR_PIT",
+      "spread": -3.0,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-23T04:43:53Z"
     }
   ]
 }
