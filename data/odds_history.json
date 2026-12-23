@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:04:30Z",
+  "generated_at": "2026-12-23T22:33:18Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -19819,6 +19819,60 @@
       "total": 42.5,
       "source": "nflverse",
       "updated_at": "2026-12-23T09:31:41Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_HOU_PHI",
+      "spread": -7.0,
+      "total": 35.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-23T22:33:18Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_GB_CHI",
+      "spread": 3.5,
+      "total": 48.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-23T22:33:18Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_CLE_BAL",
+      "spread": 3.0,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-23T22:33:18Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_NE_NYJ",
+      "spread": 2.5,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-23T22:33:18Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_TEN_LV",
+      "spread": 3.0,
+      "total": 51.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-23T22:33:18Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_IND_CLE",
+      "spread": 6.0,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-23T22:33:18Z"
     }
   ]
 }
