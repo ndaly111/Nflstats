@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:50:15Z",
+  "generated_at": "2026-12-24T09:48:58Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -19918,6 +19918,15 @@
       "total": 50.5,
       "source": "nflverse",
       "updated_at": "2026-12-24T04:50:15Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_NE_NYJ",
+      "spread": 3.0,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-24T09:48:58Z"
     }
   ]
 }
