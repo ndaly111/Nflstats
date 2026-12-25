@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:28:32Z",
+  "generated_at": "2026-12-25T04:35:19Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "seasons": {
     "2026": {
@@ -2214,7 +2214,7 @@
           "week": 17,
           "home": "JAX",
           "away": "WAS",
-          "gameday": "2027-01-03",
+          "gameday": "2027-01-02",
           "season_type": null,
           "game_type": "REG"
         },
@@ -2223,7 +2223,7 @@
           "week": 17,
           "home": "LAC",
           "away": "KC",
-          "gameday": "2027-01-03",
+          "gameday": "2027-01-02",
           "season_type": null,
           "game_type": "REG"
         },
