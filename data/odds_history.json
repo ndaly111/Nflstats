@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:35:19Z",
+  "generated_at": "2026-12-25T09:52:01Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -19963,6 +19963,24 @@
       "total": 42.5,
       "source": "nflverse",
       "updated_at": "2026-12-24T22:28:32Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_GB_CHI",
+      "spread": 3.5,
+      "total": 47.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-25T09:52:01Z"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "game_id": "2026_16_CIN_IND",
+      "spread": -8.5,
+      "total": 53.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-25T09:52:01Z"
     }
   ]
 }

@@ -397765,7 +397765,8 @@
         12,
         13,
         14,
-        15
+        15,
+        16
       ],
       "teams": [
         {
@@ -400378,6 +400379,20 @@
               "def_pass_plays": 24,
               "def_rush": 0.054472682907320824,
               "def_rush_plays": 43
+            },
+            "16": {
+              "off": -0.09977094346796296,
+              "off_plays": 91,
+              "def": 0.1936522152036506,
+              "def_plays": 75,
+              "off_pass": -0.05226001089226056,
+              "off_pass_plays": 28,
+              "off_rush": -0.07086662620021152,
+              "off_rush_plays": 37,
+              "def_pass": 0.37732646380972473,
+              "def_pass_plays": 29,
+              "def_rush": 0.11882738333263736,
+              "def_rush_plays": 28
             }
           }
         },
@@ -402991,6 +403006,20 @@
               "def_pass_plays": 31,
               "def_rush": -0.07909752057197171,
               "def_rush_plays": 26
+            },
+            "16": {
+              "off": -0.1936522152036506,
+              "off_plays": 75,
+              "def": 0.09977094346796296,
+              "def_plays": 91,
+              "off_pass": -0.37732646380972473,
+              "off_pass_plays": 29,
+              "off_rush": -0.11882738333263736,
+              "off_rush_plays": 28,
+              "def_pass": 0.05226001089226056,
+              "def_pass_plays": 28,
+              "def_rush": 0.07086662620021152,
+              "def_rush_plays": 37
             }
           }
         },
@@ -410473,10 +410502,38 @@
           "points_against": 21,
           "net_epa_pp": 0.14217157326111332,
           "plays": 176
+        },
+        {
+          "game_id": "2026_16_HOU_PHI",
+          "week": 16,
+          "team": "HOU",
+          "opp": "PHI",
+          "off_epa_pp": -0.09977094346796296,
+          "def_epa_pp": 0.1936522152036506,
+          "off_plays": 91,
+          "def_plays": 75,
+          "points_for": 17,
+          "points_against": 13,
+          "net_epa_pp": 0.09388127173568765,
+          "plays": 166
+        },
+        {
+          "game_id": "2026_16_HOU_PHI",
+          "week": 16,
+          "team": "PHI",
+          "opp": "HOU",
+          "off_epa_pp": -0.1936522152036506,
+          "def_epa_pp": 0.09977094346796296,
+          "off_plays": 75,
+          "def_plays": 91,
+          "points_for": 13,
+          "points_against": 17,
+          "net_epa_pp": -0.09388127173568765,
+          "plays": 166
         }
       ]
     }
   },
-  "generated_at": "2026-12-24T09:48:55Z",
-  "git_sha": "66577019a3ac8d1be4ac0957c0cb6d0a8b69bd23"
+  "generated_at": "2026-12-25T09:51:58Z",
+  "git_sha": "2480300237245143f793b2bd7e7f5351c62add40"
 }
