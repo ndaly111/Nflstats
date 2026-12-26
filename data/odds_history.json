@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:31:46Z",
+  "generated_at": "2026-12-26T09:24:22Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -20071,6 +20071,33 @@
       "total": 46.5,
       "source": "nflverse",
       "updated_at": "2026-12-26T04:31:46Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_DEN_NE",
+      "spread": -3.0,
+      "total": 39.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-26T09:24:22Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_LA_TB",
+      "spread": -3.5,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-26T09:24:22Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_HOU_GB",
+      "spread": 4.5,
+      "total": 46.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-26T09:24:22Z"
     }
   ]
 }
