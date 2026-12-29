@@ -400117,6 +400117,20 @@
               "def_pass_plays": 50,
               "def_rush": -0.0355544440925211,
               "def_rush_plays": 18
+            },
+            "16": {
+              "off": -0.09390465689753534,
+              "off_plays": 82,
+              "def": 0.18530739102454122,
+              "def_plays": 72,
+              "off_pass": 0.06235334224496278,
+              "off_pass_plays": 35,
+              "off_rush": -0.19432923567585533,
+              "off_rush_plays": 30,
+              "def_pass": 0.13485083777106283,
+              "def_pass_plays": 34,
+              "def_rush": 0.2848343275564619,
+              "def_rush_plays": 20
             }
           }
         },
@@ -402898,6 +402912,20 @@
               "def_pass_plays": 27,
               "def_rush": 0.10453792038402068,
               "def_rush_plays": 28
+            },
+            "16": {
+              "off": -0.18530739102454122,
+              "off_plays": 72,
+              "def": 0.09390465689753534,
+              "def_plays": 82,
+              "off_pass": -0.13485083777106283,
+              "off_pass_plays": 34,
+              "off_rush": -0.2848343275564619,
+              "off_rush_plays": 20,
+              "def_pass": -0.06235334224496278,
+              "def_pass_plays": 35,
+              "def_rush": 0.19432923567585533,
+              "def_rush_plays": 30
             }
           }
         },
@@ -411204,6 +411232,34 @@
           "plays": 147
         },
         {
+          "game_id": "2026_16_NYG_DET",
+          "week": 16,
+          "team": "DET",
+          "opp": "NYG",
+          "off_epa_pp": -0.09390465689753534,
+          "def_epa_pp": 0.18530739102454122,
+          "off_plays": 82,
+          "def_plays": 72,
+          "points_for": 17,
+          "points_against": 10,
+          "net_epa_pp": 0.09140273412700588,
+          "plays": 154
+        },
+        {
+          "game_id": "2026_16_NYG_DET",
+          "week": 16,
+          "team": "NYG",
+          "opp": "DET",
+          "off_epa_pp": -0.18530739102454122,
+          "def_epa_pp": 0.09390465689753534,
+          "off_plays": 72,
+          "def_plays": 82,
+          "points_for": 10,
+          "points_against": 17,
+          "net_epa_pp": -0.09140273412700588,
+          "plays": 154
+        },
+        {
           "game_id": "2026_16_SF_KC",
           "week": 16,
           "team": "KC",
@@ -411318,6 +411374,6 @@
       ]
     }
   },
-  "generated_at": "2026-12-28T10:49:17Z",
-  "git_sha": "abc3e21cf8d97cd5f2540c3a46c949885f670edc"
+  "generated_at": "2026-12-29T10:24:41Z",
+  "git_sha": "b7f0d253f21cfefe9206b1d2288221abc593fd29"
 }

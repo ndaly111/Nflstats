@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:28:11Z",
+  "generated_at": "2026-12-29T10:24:44Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -20629,6 +20629,15 @@
       "total": 43.5,
       "source": "nflverse",
       "updated_at": "2026-12-29T01:28:11Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_BUF_MIA",
+      "spread": -17.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-29T10:24:44Z"
     }
   ]
 }
