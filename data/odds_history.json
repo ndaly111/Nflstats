@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:03:27Z",
+  "generated_at": "2026-12-30T04:53:10Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -20737,6 +20737,24 @@
       "total": 41.5,
       "source": "nflverse",
       "updated_at": "2026-12-29T23:03:27Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_PIT_TEN",
+      "spread": -2.5,
+      "total": 37.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-30T04:53:10Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_LV_ARI",
+      "spread": -6.0,
+      "total": 46.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-30T04:53:10Z"
     }
   ]
 }
