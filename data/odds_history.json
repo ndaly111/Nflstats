@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:52:39Z",
+  "generated_at": "2026-12-31T23:08:20Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -20872,6 +20872,87 @@
       "total": 53.5,
       "source": "nflverse",
       "updated_at": "2026-12-31T13:52:39Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_BAL_CIN",
+      "spread": 10.5,
+      "total": 51.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_IND_CLE",
+      "spread": 6.5,
+      "total": 41.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_NYG_DAL",
+      "spread": 3.0,
+      "total": 53.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_BUF_MIA",
+      "spread": -16.5,
+      "total": 43.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_MIN_NYJ",
+      "spread": -3.5,
+      "total": 38.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_LV_ARI",
+      "spread": -4.5,
+      "total": 46.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_DET_CHI",
+      "spread": 6.0,
+      "total": 49.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_PHI_SF",
+      "spread": 16.5,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_HOU_GB",
+      "spread": 3.5,
+      "total": 40.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T23:08:20Z"
     }
   ]
 }
