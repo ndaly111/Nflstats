@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:09:33Z",
+  "generated_at": "2026-12-31T13:52:39Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -20863,6 +20863,15 @@
       "total": 41.5,
       "source": "nflverse",
       "updated_at": "2026-12-31T10:09:33Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_NYG_DAL",
+      "spread": 2.5,
+      "total": 53.5,
+      "source": "nflverse",
+      "updated_at": "2026-12-31T13:52:39Z"
     }
   ]
 }
