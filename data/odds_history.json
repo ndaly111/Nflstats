@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:17:47Z",
+  "generated_at": "2027-01-01T10:40:09Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -20998,6 +20998,24 @@
       "total": 38.5,
       "source": "nflverse",
       "updated_at": "2027-01-01T05:17:47Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_KC_LAC",
+      "spread": -7.5,
+      "total": 44.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-01T10:40:09Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_PIT_TEN",
+      "spread": -2.5,
+      "total": 38.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-01T10:40:09Z"
     }
   ]
 }
