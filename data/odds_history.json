@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:08:20Z",
+  "generated_at": "2027-01-01T05:17:47Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -20953,6 +20953,51 @@
       "total": 40.5,
       "source": "nflverse",
       "updated_at": "2026-12-31T23:08:20Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_BAL_CIN",
+      "spread": 10.5,
+      "total": 52.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-01T05:17:47Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_BUF_MIA",
+      "spread": -16.5,
+      "total": 44.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-01T05:17:47Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_PIT_TEN",
+      "spread": -3.0,
+      "total": 38.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-01T05:17:47Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_DET_CHI",
+      "spread": 5.5,
+      "total": 49.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-01T05:17:47Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_PHI_SF",
+      "spread": 15.5,
+      "total": 38.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-01T05:17:47Z"
     }
   ]
 }
