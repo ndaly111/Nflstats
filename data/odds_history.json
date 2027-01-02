@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:14:42Z",
+  "generated_at": "2027-01-02T04:48:08Z",
   "source": "nflverse-data schedules/games via nflreadpy",
   "history": [
     {
@@ -21061,6 +21061,24 @@
       "total": 41.5,
       "source": "nflverse",
       "updated_at": "2027-01-01T23:14:42Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_BUF_MIA",
+      "spread": -15.5,
+      "total": 44.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-02T04:48:08Z"
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "game_id": "2026_17_DET_CHI",
+      "spread": 6.0,
+      "total": 49.5,
+      "source": "nflverse",
+      "updated_at": "2027-01-02T04:48:08Z"
     }
   ]
 }
